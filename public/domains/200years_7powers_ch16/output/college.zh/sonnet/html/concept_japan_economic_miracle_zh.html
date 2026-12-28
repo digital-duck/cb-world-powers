@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan Economic Miracle | 200Years 7Powers Ch16</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{padding:40px 24px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="japan-economic-miracle">Japan Economic Miracle</h2>
+<p><strong>日本经济奇迹</strong>指日本战后经济的长期高速增长。其中1955—1973年为高速增长期，实际GDP年均增长约10%；1973年后放缓，但到80年代仍快于多数发达国家。1964年东京奥运会与新干线通车，是日本重返世界舞台的标志。1968年日本国民生产总值超过西德，居资本主义世界第二；80年代，其世界第二经济大国的地位进一步巩固。</p>
+<p>主要动力包括：高储蓄支撑高投资、引进并改良外国技术、农村劳动力转入工业、出口扩张，以及通商产业省的产业政策（其作用大小仍有争议）。</p>
+<p>分析增长的基本工具是复利公式。若产出初值为 $Y_0$，年增长率恒为 $g$，则 $t$ 年后：</p>
+$$Y_t = Y_0(1+g)^t$$
+<p>令 $Y_t = 2Y_0$，得翻倍时间：</p>
+$$T = \frac{\ln 2}{\ln(1+g)}$$
+<h3 id="例题-国民收入倍增计划">例题：国民收入倍增计划</h3>
+<p>1960年，池田勇人内阁提出十年内使国民收入翻倍。</p>
+<p><strong>问：</strong> 所需年均增长率是多少？若实际以10%增长，几年即可翻倍？</p>
+<p><strong>解：</strong> 由 $(1+g)^{10}=2$ 得</p>
+$$g = 2^{1/10}-1 \approx 7.2\%$$
+<p>若 $g=10\%$，则</p>
+$$T=\frac{\ln 2}{\ln 1.1}\approx 7.3 \text{ 年}$$
+<p>可见增长率仅高出约3个百分点，翻倍时间就缩短近三年。</p>
+<h3 id="解题应用-增长从何而来">解题应用：增长从何而来？</h3>
+<p>增长核算把产出增长分解为资本、劳动和全要素生产率（技术与效率，记为 $A$）的贡献。在柯布–道格拉斯生产函数 $Y=AK^{\alpha}L^{1-\alpha}$ 下，近似有</p>
+$$g_Y \approx g_A + \alpha g_K + (1-\alpha) g_L$$
+<p><strong>问：</strong> 假设某高增长时期 $g_Y=10\%$，$g_K=12\%$，$g_L=1.5\%$，$\alpha=0.35$（示例数据，非历史统计）。求 $g_A$。</p>
+<p><strong>解：</strong></p>
+$$g_A \approx 10\% - 0.35(12\%) - 0.65(1.5\%) \approx 4.8\%$$
+<p>资本贡献4.2个百分点，劳动约1个百分点，生产率约4.8个百分点。结论是：在这组假设下，增长不只靠“多投入”，更靠“用得更好”。</p>
+<p><strong>练习：</strong> 若增长率降至4%，翻倍需要多久？为什么会放缓？</p>
+<p><strong>思路：</strong> $T=\ln 2/\ln 1.04\approx 17.7$ 年。可从两方面解释：一是1973年石油危机推高了能源成本；二是随着日本接近技术前沿，引进技术的“追赶红利”减少，农村可转移的劳动力也趋于枯竭。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

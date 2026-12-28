@@ -6,11 +6,15 @@
 <title>Germany Division And Wall | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,18 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="germany-division-and-wall">Germany Division And Wall</h2>
-<p><strong>定义</strong></p>
-<p>1945年,盟国将德国划分为四个占领区;随着美苏冷战对立加深,西方三个占领区于1949年5月合并为德意志联邦共和国(西德),实行议会民主与市场经济,加入北约阵营;同年10月,苏联占领区成立德意志民主共和国(东德),实行一党制计划经济,加入华沙条约集团。首都柏林同样一分为二,西柏林成为深处东德境内的一块"孤岛"。这次分裂不是德国人自主选择的结果,而是美苏两大阵营在各自占领区强加不同制度的直接后果——分裂线沿占领区边界划定,与民族、语言、文化无关。</p>
-<p><strong>具体事例:柏林墙的修建</strong></p>
-<p>分裂初期,两德边境虽有管制,但柏林市内仍可自由往来,这为东德人提供了一条"用脚投票"的通道。1949至1961年间,约270万东德人经西柏林逃往西方,其中大量是医生、工程师、教师等青壮年技术人才,占东德总人口近六分之一。这种人才流失严重威胁东德政权的经济运转与政治合法性。1961年8月13日凌晨,东德军警在苏联支持下连夜用铁丝网封锁东西柏林边界,数日后改建为混凝土高墙,墙体最终延伸约155公里,设有瞭望塔、雷区与自动射击装置。修建当晚,数百个家庭被瞬间隔断,许多人此后数十年未能再见亲人。柏林墙将原本抽象的意识形态分界线转化为一道物理屏障,此后逃亡东德者需冒生命危险,官方记录显示至少140人在翻越或穿越柏林墙时被射杀或身亡。</p>
-<p><strong>分析应用:如何解读"分裂的物化"</strong></p>
-<p>柏林墙案例揭示了冷战对抗中一个反复出现的规律:当一种政治分裂缺乏民众自愿认同的基础时,维系分裂的一方往往被迫诉诸物理强制手段。可以将这一逻辑推广运用于分析其他冷战边界个案——比较朝鲜半岛的三八线、越南的北纬十七度线,思考它们各自"物化"的时间点、触发因素(人口外流、军事对峙或外部协议)与后续影响,理解意识形态边界为何会、以及何时会转化为混凝土与铁丝网构成的实体边境。</p>
+<p><strong>定义。</strong> “德国分裂与柏林墙”指二战后德国从分区占领走向两个国家并立，再到边界被实体封锁的过程。战败的德国由美、英、法、苏分区占领，首都柏林虽位于苏占区内，也被分为四个占领区。冷战加剧后，西方三国占领区于1949年5月组成德意志联邦共和国（西德），苏占区于同年10月成立德意志民主共和国（东德）。1961年8月13日，东德开始修建柏林墙，以阻止人口大量外流。要分清两个层次：1949年是<strong>政治分裂</strong>，1961年则使分裂在柏林变为<strong>物理隔绝</strong>。</p>
+<p><strong>例题：为什么到1961年才建墙？</strong></p>
+<p><em>第一步，找出漏洞。</em> 1952年东德已封锁两德之间的边界，但柏林市内仍可较自由地往来。东德居民进入西柏林后，便可转往西德。</p>
+<p><em>第二步，估计规模。</em> 1949年至1961年约有270万人离开东德，而东德1950年人口约1800万。粗略比例为</p>
+$$\frac{270\ \text{万}}{1800\ \text{万}} = 15\%$$
+<p><em>第三步，分析后果。</em> 出走者中有大量青壮年和医生、工程师等专业人员，经济损失远超人数本身所显示的程度。</p>
+<p><em>结论：</em> 建墙主要是为了把本国居民留在境内，尽管东德官方称之为“反法西斯防卫墙”。</p>
+<p><strong>解题应用。</strong> 遇到“某国为何采取封锁措施”一类问题，可按四步分析：<strong>压力</strong>（什么问题在恶化）→<strong>渠道</strong>（问题通过哪里发生）→<strong>措施</strong>（如何堵住渠道）→<strong>代价与局限</strong>（根本原因是否消除）。</p>
+<p>试用此框架评价柏林墙。压力是人才与劳动力流失，渠道是西柏林，措施是筑墙并严格守卫边境。短期内外逃锐减，东德经济趋于稳定；代价是家庭被迫分离、越境者丧生、政权形象受损。生活水平差距和政治自由受限等根本原因并未消除。因此，当1989年匈牙利开放边境、东德国内抗议高涨时，压力再度爆发，柏林墙于11月9日开放，两德于1990年10月3日统一。</p>
+<p><strong>练习：</strong> 有人说“柏林墙造成了德国分裂”。请用时间顺序反驳或修正这一说法。（提示：区分分裂的起点与分裂的强化。）</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

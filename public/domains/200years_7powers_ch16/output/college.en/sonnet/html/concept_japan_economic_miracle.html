@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan Economic Miracle | 200Years 7Powers Ch16</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{padding:40px 24px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="japan-economic-miracle">Japan Economic Miracle</h2>
+<p>The <strong>Japanese economic miracle</strong> was the period of rapid growth that turned a war-damaged country into an industrial power. Real GDP grew about 10% per year from the mid-1950s to 1973, then roughly 4% per year through the 1980s. The 1964 Tokyo Olympics and the new Shinkansen bullet train showcased the transformation, and in 1968 Japan became the second-largest market economy, behind the United States.</p>
+<p>Several forces reinforced one another. High household savings financed factories and equipment, workers moved from farms to more productive industrial jobs, and firms adopted and improved foreign technology. The Ministry of International Trade and Industry (MITI) steered support toward industries such as steel and electronics, although historians debate how decisive this was. Access to export markets and a security alliance with the United States also helped.</p>
+<p>Growth compounds. If output starts at $Y_0$ and grows at a constant annual rate $g$, then after $t$ years</p>
+$$
+Y_t = Y_0(1+g)^t
+$$
+<h3 id="worked-example">Worked example</h3>
+<p>In 1960, Prime Minister Ikeda announced a plan to double national income in ten years. What annual growth rate does that require?</p>
+<p>Set $Y_{10} = 2Y_0$:</p>
+$$
+(1+g)^{10} = 2 \quad\Rightarrow\quad g = 2^{1/10} - 1 \approx 0.072
+$$
+<p>The target was about 7.2% per year. At 10% growth, the doubling time is instead</p>
+$$
+t = \frac{\ln 2}{\ln 1.10} \approx 7.3 \text{ years}
+$$
+<p>so sustained growth at that pace beats the deadline by almost three years.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Was the miracle just a matter of adding more machines and workers? <strong>Growth accounting</strong> separates the sources:</p>
+$$
+g_Y \approx g_A + \alpha g_K + (1-\alpha) g_L
+$$
+<p>Here $g_Y$, $g_K$, and $g_L$ are the growth rates of output, capital, and labor, $\alpha$ is capital's share of income, and $g_A$ is growth in <strong>total factor productivity</strong> (output gains not explained by more inputs).</p>
+<p>Suppose an economy resembling high-growth Japan has $g_Y = 10\%$, $g_K = 12\%$, $g_L = 1.5\%$, and $\alpha = \frac{1}{3}$. These are illustrative values, not historical estimates.</p>
+$$
+g_A \approx 10 - \tfrac{1}{3}(12) - \tfrac{2}{3}(1.5) = 5\%
+$$
+<p>Capital contributes 4 percentage points, labor 1, and productivity 5. In this scenario, investment matters greatly but explains less than half of growth.</p>
+<p><strong>Try it:</strong> Why might growth slow as Japan approached the technological frontier? Consider what happens to $g_A$ when there is less foreign technology left to adopt, and to the payoff from each new machine as capital accumulates (diminishing returns). The 1973 oil shock added further pressure, and the collapse of asset-price bubbles in the early 1990s began a long period of much slower growth.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -6,11 +6,15 @@
 <title>Uk Interwar Strain | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="uk-interwar-strain">Uk Interwar Strain</h2>
-<p><strong>定义</strong></p>
-<p>两次世界大战之间的二十年里，英国陷入了一种结构性困境:它仍然拥有世界上最大的帝国和最庞大的海军传统,但支撑这一切的经济基础已经被第一次世界大战严重削弱。战争期间英国向美国借款近8.5亿英镑,战后又背负着巨额国内债务;煤炭、纺织、造船等传统出口工业逐渐丧失国际竞争力,失业率在整个1920年代都维持在10%以上。1929年爆发的大萧条进一步打击了这个已经脆弱的经济体——到1932年,英国失业人数超过270万,政府被迫放弃金本位制,财政政策的首要目标从"维持帝国秩序"转向了"保住国内稳定"。这种经济上的收缩,与德国在希特勒治下军备重整、迅速崛起的态势形成了尖锐对比,英国的战略选择因此被牢牢锁定在"实力不足以对抗"的框架之内。</p>
-<p><strong>具体案例:1938年慕尼黑协定</strong></p>
-<p>1938年9月,面对希特勒要求吞并捷克斯洛伐克苏台德地区的要求,英国首相张伯伦三次飞往德国与希特勒会谈,最终与法国、意大利一道,在未让捷克斯洛伐克代表参与决策的情况下,签署了慕尼黑协定,同意德国吞并苏台德地区。张伯伦回国后宣称这带来了"一代人的和平",但这一让步实际上向德国交出了捷克斯洛伐克的边境防御工事和斯柯达兵工厂——欧洲第二大军工生产基地。不到六个月后,1939年3月,德国吞并了捷克斯洛伐克全境,证明了绥靖政策未能阻止而只是延缓了冲突的爆发。</p>
-<p><strong>问题分析训练</strong></p>
-<p>如果要评估英国为何选择绥靖而非直接对抗,须将经济数据与战略决策并置分析:1938年英国的军费开支约占GDP的7%,而重整军备(尤其是雷达网络和"喷火"战斗机产能)仍在进行中,尚未达到可与德国空军抗衡的规模;财政部内部评估认为,英国若在1938年开战,难以承受一场消耗战。据此可以论证,慕尼黑协定与其说是道德失误,不如说是对经济、军事实力落差的理性(尽管代价高昂)回应——争取时间的策略,虽然客观上也让德国获得了更多重整军备的窗口期。这正是英国走向1939年被迫对德宣战、并在此后依赖美国援助(如1941年租借法案)的前奏。</p>
+<p><strong>定义</strong>：“两次大战间的英国国力紧张”是指1919至1939年间，英国的全球防务承诺超出了其经济与财政的轻松承受范围。其根源包括一战债务沉重、出口产业衰退、失业长期偏高，而帝国防务范围却有增无减。分析这一概念的关键是权衡：同一笔财政资源无法同时充分满足偿债、社会救济、稳定货币和重整军备。</p>
+<p>债务压力可以用政府债务动态的近似关系来分析：</p>
+$$
+\Delta b \approx (r-g)\,b - s
+$$
+<p>其中 $b$ 是债务与国内生产总值之比，$r$ 是债务的名义利率，$g$ 是名义经济增长率，$s$ 是基本财政盈余（不计利息支出的盈余）占国内生产总值的比重。</p>
+<p><strong>例题</strong>：以下是贴近1920年代处境的假设数值。设 $b=1.6$，$r=0.045$，$g=-0.01$。要使债务比率不再上升，基本盈余需要多大？</p>
+<p>令 $\Delta b=0$，得</p>
+$$
+s=(r-g)\,b=(0.045+0.01)\times 1.6=0.088
+$$
+<p>即盈余须达国内生产总值的8.8%。若名义增长率回升到 $g=0.03$，则只需 $s=0.015\times 1.6=0.024$，即2.4%。可见通货紧缩与停滞会大幅加重债务负担。1925年英国按战前平价（1英镑兑4.86美元）恢复金本位，使出口更困难，并加大了国内的通缩压力。</p>
+<p><strong>解题应用</strong>：遇到“英国为何在1938年慕尼黑会议上对希特勒让步”这类问题，可按三步分析。</p>
+<li><strong>列出承诺</strong>：本土、地中海、印度和远东都需要防卫，潜在对手包括德国、意大利和日本。</li>
+<li><strong>找出约束</strong>：大萧条冲击税基与出口，1931年英国被迫放弃金本位；财政部担心过快扩军会损害国际收支与长期作战能力。</li>
+<li><strong>判断选择</strong>：绥靖可以理解为缩减对手数量、为重整军备争取时间的尝试。</li>
+<p>但应避免经济决定论。英国在1930年代中期已开始重整军备，让步还受到反战民意、对《凡尔赛条约》公正性的怀疑、自治领态度、法国的犹豫和领导人判断的影响。因此，较严谨的结论是：国力紧张<strong>限制</strong>了英国的选择，却没有<strong>决定</strong>唯一的选择。</p>
+<p><strong>练习</strong>：沿用 $b=1.6$、$r=0.045$、$g=-0.01$，若政府只能维持 $s=0.05$，债务比率一年约变化多少？这对增加军费意味着什么？（答案：$\Delta b\approx 0.038$，即上升约3.8个百分点；若增加军费而不增税或削减其他支出，盈余会缩小，债务比率将上升得更快。）</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

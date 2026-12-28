@@ -6,11 +6,15 @@
 <title>Uk Entente And Wwi | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="uk-entente-and-wwi">Uk Entente And Wwi</h2>
-<p><strong>定义</strong></p>
-<p>英国在19世纪奉行"光荣孤立"（Splendid Isolation）政策，避免与欧陆列强缔结永久同盟，以保持行动自由、专注于维护海上霸权与殖民帝国。但进入20世纪后,德国的崛起——尤其是1898年起提尔皮茨海军法案推动的大规模造舰计划——直接威胁到英国皇家海军的两强标准（须同时超过世界第二、第三海军力量总和）。为应对这一威胁并结束与法、俄在殖民地问题上的长期摩擦,英国转向协约外交:1904年与法国签署《挚诚协议》（Entente Cordiale）,解决了埃及与摩洛哥的殖民地争端；1907年又与俄国签署协约,划分了波斯、阿富汗、西藏的势力范围,从而与法俄的既有同盟一并构成"三国协约"（Triple Entente）。这些协议本身不含正式军事互助条款,但通过外交默契、军事参谋磋商与舆论氛围,使英国的战略立场逐渐向法俄一方倾斜,对德国形成外交上的孤立。</p>
-<p><strong>具体例证</strong></p>
-<p>1911年摩洛哥危机（阿加迪尔事件）中,德国出动炮舰"豹号"施压法国,英国财政大臣劳合·乔治发表强硬的"曼森大厦演说"公开支持法国,显示协约关系已从殖民地协调演变为对德威慑的实际同盟雏形。到1914年,英法两国参谋部已就联合军事行动进行过秘密磋商,尽管内阁多数成员对是否参战仍存分歧。</p>
-<p><strong>问题分析:协约如何转化为参战</strong></p>
-<p>英国最终参战的直接触发点,不是对法俄的协约义务（因协约不具强制性军事条款）,而是1839年《伦敦条约》对比利时中立地位的保证。1914年8月4日,德国依"施里芬计划"入侵比利时以迂回攻法,英国随即以此为由对德宣战。可见,协约体系的作用在于长期重塑英国的战略认知与外交倾向——使其视德国扩张为对欧洲均势与自身安全的威胁,从而在比利时危机爆发时,几乎不存在保持中立的政治空间。分析这一因果链需要区分两层机制:协约外交提供了参战的<strong>战略倾向与舆论基础</strong>,而条约义务与比利时中立则提供了参战的<strong>法理与道义借口</strong>。理解这种"倾向—触发"的双层结构,是判断一战爆发多重原因（联盟体系、军备竞赛、民族主义、危机管理失败）相对权重的关键。</p>
+<p><strong>定义。</strong> “英国的协约外交与第一次世界大战”指英国在1904至1914年间逐步靠拢法国和俄国，最终与德国开战的过程。1904年的《英法协约》主要解决两国的殖民地争端，例如法国承认英国在埃及的地位，英国支持法国在摩洛哥的利益。1907年的《英俄条约》划分了两国在波斯等地的势力范围，由此形成通常所说的“三国协约”。</p>
+<p>关键在于区分<strong>协约</strong>与<strong>同盟</strong>：这些协定并没有规定英国必须为法国或俄国参战。它们缓和了旧对立，加深了外交与军事上的互信，但保留了英国的决定权。</p>
+<p><strong>例题。</strong> 问：既然没有参战义务，英国为何在1914年8月4日对德宣战？</p>
+<p>分析时可以分三层：</p>
+<li><strong>长期背景</strong>：德国扩建海军，威胁英国的海上优势；英国担心德国主宰欧洲大陆。</li>
+<li><strong>协约纽带</strong>：英法举行过军事参谋会谈；1912年后，法国把海军主力集中于地中海，使许多英国决策者认为，英国对法国负有道义责任。</li>
+<li><strong>直接导火索</strong>：德国为进攻法国而入侵比利时。英国依据1839年《伦敦条约》支持比利时中立，向德国发出最后通牒，要求停止侵犯。德国没有接受，英国随即宣战。</li>
+<p>结论：协约使英国更倾向于支持法国，比利时问题则提供了明确的法律与政治理由，并帮助政府争取国内支持。</p>
+<p><strong>解题应用。</strong> 试评价这一说法：“英国参战完全是因为受三国协约约束。”</p>
+<p>可按以下步骤作答：</p>
+<li><strong>辨析措辞</strong>：“完全”意味着单一原因，“受约束”意味着存在条约义务，两者都需要检验。</li>
+<li><strong>提出反证</strong>：协约没有共同防御条款；直到1914年8月初，英国内阁仍对是否参战存在分歧。</li>
+<li><strong>承认合理成分</strong>：协约带来的合作与期待，使袖手旁观可能损害英国的信誉和安全。</li>
+<li><strong>权衡因果</strong>：比利时遭入侵解释了参战的时机，对德国称霸的忧虑则解释了英国为何认为此事关系重大。</li>
+<p>示范论点：“三国协约是英国参战的重要背景，但不是自动触发战争的机制；战略利益、对法国的道义责任与比利时中立问题共同促成了决定。”</p>
+<p><strong>迁移练习。</strong> 假如德国没有入侵比利时，英国还会参战吗？请分别提出支持与反对的证据，再给出判断。注意，反事实推理只能比较可能性，不能当作已经发生的史实。较好的答案应说明：英国仍有援助法国的战略动机，但参战时间可能推迟，国内政治阻力也可能更大。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

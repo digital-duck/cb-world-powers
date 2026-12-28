@@ -6,11 +6,15 @@
 <title>France Second Empire Ambition | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -36,13 +44,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <body>
 <div class="page">
   <main>
-    <h2 id="france-second-empire-ambition">France Second Empire Ambition</h2>
-<p>1852年，路易-拿破仑·波拿巴通过公民投票建立法兰西第二帝国，自称"拿破仑三世"，以此唤起对其伯父拿破仑一世的记忆。第二帝国的核心政治逻辑是：国内的专制统治需要不断的对外军事与殖民成就来维持合法性。拿破仑三世宣称"帝国即和平"，但实际上他把对外扩张当作巩固权力、转移国内矛盾、恢复法国"大国地位"的工具。这一时期法国的对外政策呈现出两条并行主线——欧洲大陆的军事干预与海外殖民扩张。</p>
-<p>在欧洲，法国于1853–1856年参与克里米亚战争，联合英国、奥斯曼帝国对抗俄国，战后在1856年巴黎和会上取得外交主导地位，暂时恢复了法国在欧洲协调体系中的"仲裁者"身份。1859年，拿破仑三世出兵意大利，协助撒丁王国对抗奥地利，在马真塔和索尔费里诺战役中取胜，间接推动了意大利统一，法国则以此换取萨伏依和尼斯的领土。然而，1867年法国出兵墨西哥、扶植马克西米利安为傀儡皇帝的行动却以惨败告终——马克西米利安于1867年被处决，暴露出第二帝国军事冒险主义的局限。</p>
-<p>海外殖民方面，法国自1858年起逐步吞并印度支那（越南、柬埔寨），1862年迫使越南阮朝签订《西贡条约》，割让交趾支那三省；1863年柬埔寨成为法国保护国。在北非，法国于1830年已占领阿尔及尔，第二帝国时期进一步巩固并扩大在阿尔及利亚的殖民统治，将其纳入更系统的行政管理。这些殖民扩张既服务于原料与市场需求，也是"大国荣耀"叙事的重要组成部分。</p>
-<p>第二帝国的对外扩张模式提供了一个可供比较分析的历史案例：军事胜利（克里米亚、意大利）可以短期巩固统治合法性，但过度扩张的冒险行动（墨西哥远征）会反噬国家信誉与资源。这种"胜利依赖症"式的对外政策，最终在1870年普法战争中遭遇决定性检验——法国在色当战役惨败，拿破仑三世本人被俘，第二帝国随即崩溃，这一结局印证了依靠对外军事声望维系国内统治的深层脆弱性。</p>
+    <h2 id="法兰西第二帝国的雄心">法兰西第二帝国的雄心</h2>
+<p><strong>定义。</strong> “第二帝国的雄心”指拿破仑三世在1852年称帝后，试图通过欧洲军事干预和海外殖民扩张，恢复法国的大国威望。其动机有三层：</p>
+<li><strong>外交上</strong>，突破1815年维也纳体系对法国的约束；</li>
+<li><strong>内政上</strong>，以对外胜利巩固政权合法性，争取军队、天主教徒和工商界的支持；</li>
+<li><strong>经济与帝国利益上</strong>，拓展贸易、海军据点和势力范围。</li>
+<p>分析时要注意，这些目标可能彼此冲突，军事胜利也不等于战略成功。</p>
+<p><strong>范例分析：1859年意大利战争。</strong> 可按“目标、手段、收益、代价”四步拆解。</p>
+<li><strong>目标</strong>：削弱奥地利在意大利的势力，扩大法国影响。</li>
+<li><strong>手段</strong>：与撒丁王国结盟，对奥作战。</li>
+<li><strong>收益</strong>：法撒联军在马真塔和索尔费里诺取胜；法国于1860年取得萨伏依和尼斯。</li>
+<li><strong>代价</strong>：拿破仑三世中途与奥地利议和，令意大利民族主义者失望；统一进程随后超出法国的控制，而法军继续保护罗马教廷，又加深了法意矛盾。</li>
+<p>结论：这场战争在短期内提升了威望、扩大了领土，但长期看，也帮助造就了一个并不完全听命于法国的新邻国。</p>
+<p><strong>解题应用。</strong> 试题：“第二帝国的对外扩张是否增强了法国实力？”不要只罗列战争，应先确定评判标准，再比较不同案例：</p>
+<p>| 案例 | 直接结果 | 评价时的关键点 | |---|---|---| | 克里米亚战争（法国1854年参战） | 联合英国等击败俄国，1856年在巴黎召开和会 | 外交威望上升，但伤亡沉重 | | 印度支那（1858年起） | 占领西贡，1863年将柬埔寨纳为保护国 | 殖民版图扩大，以武力压制当地社会为代价 | | 北非阿尔及利亚 | 延续1830年开始的征服，1857年进攻并控制卡比利亚 | 统治扩展，但抵抗与土地剥夺问题尖锐 | | 墨西哥远征（1861–1867） | 扶植马西米连诺称帝，最终失败 | 耗费资源，损害威望 |</p>
+<p>可用论点是：“扩张一度增强了法国的国际地位和殖民版图，但目标过于分散，使实力与承诺逐渐失衡。”</p>
+<p><strong>进一步检验。</strong> 1870年普法战争中，法国在外交上陷于孤立，色当战败导致帝国崩溃。论证时应把它同普鲁士崛起、法国军事准备和外交决策结合起来，不能简单断言“殖民扩张导致帝国灭亡”。</p>
+<p><strong>练习：</strong> 分别以“国际威望”和“长期安全”为标准评价1859年战争。你的结论有何不同？请各举一项证据。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

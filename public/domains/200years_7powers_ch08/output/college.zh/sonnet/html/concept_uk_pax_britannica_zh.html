@@ -6,11 +6,15 @@
 <title>Uk Pax Britannica | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="uk-pax-britannica">Uk Pax Britannica</h2>
-<p><strong>定义</strong></p>
-<p>"英国治下的和平"（Pax Britannica）指19世纪中期至第一次世界大战前，英国凭借工业、海军与殖民优势主导世界秩序的历史阶段。这一体系的支柱有三：一是工业霸权——1850年前后英国生产了全球约一半的铁与煤、近三分之一的制成品；二是海军霸权——英国长期奉行"两强标准"（Two-Power Standard），即皇家海军吨位须超过世界排名第二、第三国家海军总吨位之和；三是自由贸易——1846年废除《谷物法》（Corn Laws）、1849年废除《航海条例》（Navigation Acts），英国单方面开放本国市场，并以此为杠杆推动他国降低关税。这套秩序并非靠殖民地直接统治全球，而是靠贸易规则、货币体系（金本位下伦敦作为世界金融中心）与海上通道控制维系，成本远低于全面军事占领。</p>
-<p><strong>具体案例</strong></p>
-<p>1842年《南京条约》是这一秩序运作方式的典型例证：英国并未吞并中国领土（除香港岛），而是强迫开放五个通商口岸、废除广州"一口通商"垄断、协定关税限定在5%左右。这种"非正式帝国"（informal empire）手法——以炮舰威胁换取贸易特权，而非占领统治——比直接殖民更省成本，也是Pax Britannica区别于此前西班牙、法国式帝国扩张的关键特征。</p>
-<p><strong>分析应用：判断一个历史阶段是否符合"治下和平"模式</strong></p>
-<p>要判断某国是否在特定时期扮演了类似角色，可用三项标准逐一检验，而非套用物理学式的"力"或"稳定态"概念： 第一，军事优势是否可核实——是否存在公开宣示且长期维持的量化标准（如两强标准）； 第二，经济规则是否由该国单方面制定并让渡部分本国利益以换取他国接受（如英国自身也开放市场，而非单纯索取）； 第三，冲突治理方式——该国是否更多依赖局部炮舰外交与条约体系，而非全面吞并领土。 以此检验1870年代英国在苏伊士运河（1875年购入运河公司股份）、埃及财政保护权等案例，会发现英国确实倾向于控制关键节点（运河、海峡、贸易港）而非大面积直接统治，这正是"治下和平"成本效益逻辑的延续，也解释了它在20世纪初面对德国海军竞赛与美国工业追赶时为何逐渐难以为继。</p>
+<h3 id="定义">定义</h3>
+<p><strong>不列颠治世</strong>（Pax Britannica，“不列颠和平”）通常指1815年拿破仑战争结束至1914年第一次世界大战爆发之间，以英国优势地位为重要支柱的国际格局。19世纪中叶是其鼎盛期，依靠四个相互支撑的支柱：</p>
+<li><strong>工业</strong>：率先完成工业革命。1860年前后，英国约占世界制造业产出的五分之一，生铁与煤炭产量约占世界一半。</li>
+<li><strong>海军</strong>：皇家海军规模远超任何对手，控制主要航道与战略据点（如直布罗陀、马耳他、新加坡）。</li>
+<li><strong>自由贸易</strong>：1846年废除《谷物法》，1849年废除大部分《航海条例》。</li>
+<li><strong>帝国与金融</strong>：殖民地提供市场和原料，伦敦是世界金融中心。</li>
+<p>注意，“和平”主要指欧洲大国间没有爆发拿破仑战争那样的全面战争，并不意味着世界太平。</p>
+<h3 id="范例分析-支柱如何相互作用">范例分析：支柱如何相互作用</h3>
+<p><strong>问题</strong>：为什么1846年后的英国敢于开放粮食进口？</p>
+<li><strong>经济动机</strong>：廉价粮食降低生活成本，缓解工资压力，有利于工业家。</li>
+<li><strong>贸易逻辑</strong>：外国向英国出售粮食，便有更多收入购买英国工业品。</li>
+<li><strong>安全条件</strong>：依赖进口的风险在于战时断供，而海军优势大大降低了这一风险。</li>
+<li><strong>政治背景</strong>：爱尔兰饥荒加剧了改革压力，首相皮尔不惜造成保守党分裂，推动废除法案。</li>
+<p><strong>结论</strong>：自由贸易不只是经济理念，它以工业竞争力和制海权为前提。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>题目</strong>：“不列颠治世是一个和平、不依靠武力的自由贸易时代。”请评价这一说法。</p>
+<p><strong>解题步骤</strong>：</p>
+<li><strong>拆分论断</strong>：“和平”“不依靠武力”“自由贸易”需分别检验。</li>
+<li><strong>寻找支持证据</strong>：1815年后欧洲长期没有全面大战；英国降低关税，1860年与法国签订《科布登—谢瓦利埃条约》。</li>
+<li><strong>寻找反证</strong>：两次鸦片战争以武力迫使中国扩大通商；1853—1856年英国参加克里米亚战争；1857年印度爆发大起义，遭到残酷镇压。</li>
+<li><strong>形成有限定的论点</strong>：该说法部分成立。欧洲大国关系相对稳定，但在欧洲以外，英国的“自由贸易”常以炮舰和殖民统治为后盾。</li>
+<p><strong>自测</strong>：如果另一个国家的工业产出迅速追上英国，上述哪根支柱会最先承压？请以1870年后的德国和美国为例，说明工业变化如何进一步影响贸易政策与海军开支。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

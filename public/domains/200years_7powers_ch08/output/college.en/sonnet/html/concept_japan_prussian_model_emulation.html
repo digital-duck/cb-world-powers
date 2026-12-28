@@ -45,11 +45,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="japan-prussian-model-emulation">Japan Prussian Model Emulation</h2>
-<p>When the Meiji government sent the statesman Ito Hirobumi to Europe in 1882 to study constitutional systems, he deliberately bypassed the British and French models in favor of Prussia and the newly unified German Empire. The choice was not accidental. Japan's leaders wanted a constitution that preserved strong centralized authority under a monarch while presenting the outward form of a modern parliamentary state — precisely what Otto von Bismarck had engineered for Germany in 1871. The result, promulgated in 1889 as the Meiji Constitution, borrowed the German framework almost point for point: a bicameral legislature (the Diet) with limited power over the executive, ministers responsible to the Emperor rather than to parliament, and a monarch described as "sacred and inviolable."</p>
-<p>The most consequential borrowing was structural rather than symbolic: both constitutions granted the military a right of "supreme command" (in Japanese, tosuiken) that let the army and navy report directly to the Emperor, circumventing the civilian cabinet entirely. In Germany, this arrangement let the Prussian General Staff operate with little check from the Reichstag. In Japan, the same clause meant that by the 1930s, army and navy ministers could resign to bring down a cabinet, and military leaders could pursue actions abroad — such as the 1931 Manchurian Incident — without prime ministerial authorization. The Kwantung Army's officers fabricated a pretext, invaded Manchuria, and presented Tokyo with a fait accompli; the civilian government, lacking constitutional authority over the military chain of command, could only ratify what had already happened.</p>
-<p>This flaw illustrates a broader lesson in institutional design: copying a constitutional structure without also inheriting the balancing norms or crises that shaped it can transplant the model's weaknesses along with its strengths. Prussia's military autonomy emerged from a specific 19th-century context of unification wars where army prestige was unquestioned; Japan inherited the same legal loophole without the same counterweights, and it became one of the direct institutional causes of the military's growing autonomy in the run-up to World War II — a case study for constitutional designers on how a clause modeled on another nation's constitution can produce very different, and destabilizing, consequences once local political incentives change.</p>
+<p><strong>Definition.</strong> Japan's Prussian model emulation was the Meiji leadership's deliberate borrowing of German constitutional design, most visibly in the Constitution of 1889. Itō Hirobumi studied in Germany and Austria in 1882–83, and German advisers such as Hermann Roesler helped with the drafting. The attraction was a system with an elected legislature but a strong monarch: the Diet could debate and vote on budgets, while ministers answered to the Emperor rather than to a parliamentary majority.</p>
+<p>The critical flaw lay in military access. Article 11 gave the Emperor supreme command of the army and navy. In practice, the military chiefs of staff could report to him directly on command matters, bypassing the Prime Minister. This followed the German arrangement, in which the General Staff had its own line to the Kaiser. Civilians governed, but they did not fully control the armed forces.</p>
+<p><strong>Worked example.</strong> In 1912 the army wanted two new divisions, and Prime Minister Saionji's cabinet refused on financial grounds. The Army Minister resigned and reported directly to the Emperor. Because service ministers had to be military officers (from 1900 to 1913, active-duty ones), the army could decline to supply a replacement. Without an Army Minister, the cabinet collapsed. The army needed no coup: the rules themselves gave it a veto over the government's existence.</p>
+<pre class="mermaid">flowchart TD
+    E[Emperor]
+    C[Prime Minister and Cabinet]
+    M[Military Chiefs of Staff]
+    D[Imperial Diet]
+    E -->|appoints| C
+    M -->|direct access| E
+    M -.->|supplies service ministers| C
+    D -->|votes on budget| C</pre>
+<p><em>Command advice reached the Emperor without passing through the cabinet, while the military also held leverage over the cabinet's survival.</em></p>
+<p><strong>Problem-solving application.</strong> To predict whether a constitution gives civilians control of the military, ask three questions:</p>
+<li><strong>Command:</strong> Can officers reach the head of state without civilian approval?</li>
+<li><strong>Staffing:</strong> Can the military bring down a cabinet by withholding a minister?</li>
+<li><strong>Accountability:</strong> Can an elected body remove whoever directs the military?</li>
+<p>Apply this to 1931, when officers of the Kwantung Army staged the Mukden Incident and overran Manchuria. The cabinet wanted to contain the fighting, but it lacked clear authority over operations (question 1), risked collapse if it antagonized the army (question 2), and could not rely on the Diet to direct the military (question 3). All three tests fail, so weak restraint is the expected outcome.</p>
+<p>Note the limit of this reasoning. Institutions made military independence possible, not inevitable. During the 1920s, party cabinets managed to cut army strength. Explaining the 1930s also requires economic crisis, political violence, and the fading influence of the elder statesmen who had informally held the system together.</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

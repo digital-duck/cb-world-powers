@@ -6,11 +6,15 @@
 <title>Russia Soviet Collapse 1991 | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="russia-soviet-collapse-1991">Russia Soviet Collapse 1991</h2>
-<p><strong>定义</strong></p>
-<p>1985年,戈尔巴乔夫出任苏共总书记后推行"公开性"(Glasnost)与"改革"(Perestroika)两项政策。公开性放松了对媒体和言论的管控,允许公众批评官僚体制、揭露历史真相(如1986年切尔诺贝利核事故的隐瞒);改革则试图在保留社会主义框架的前提下引入市场机制,给予企业更大自主权。这两项政策的本意是挽救停滞的苏联经济与僵化的政治体制,但结果适得其反:公开性打开了批评闸门,却没有配套的合法渠道去吸纳这些不满;改革松动了中央计划体制,却未能建立起有效的市场替代机制,导致生产链条紊乱、消费品短缺加剧。政策的"意外"之处在于,统治合法性一旦依赖于对信息和经济的严密控制,任何局部松绑都可能引发连锁式的失控。</p>
-<p><strong>实例分析</strong></p>
-<p>最直接的证据是加盟共和国的连锁脱离。1990年3月,立陶宛率先宣布独立;到1991年8月,保守派发动"819政变"试图罢黜戈尔巴乔夫、逆转改革,但政变仅持续三天便因军队拒绝镇压民众和叶利钦在莫斯科的公开抵抗而失败。政变的失败彻底摧毁了苏共和中央政府的权威——此后数月内,乌克兰(12月1日公投,90%赞成独立)、白俄罗斯等加盟共和国相继宣布独立。1991年12月8日,俄罗斯、乌克兰、白俄罗斯三国领导人签署《别洛韦日协议》,宣布苏联不复存在;12月25日戈尔巴乔夫辞职,次日苏联最高苏维埃通过决议正式解散联盟。短短六年间,一个拥有近2.9亿人口、覆盖近2240万平方公里的超级大国分裂为15个独立国家。</p>
-<p><strong>问题解决应用</strong></p>
-<p>理解这一进程的关键在于区分"改革的意图"与"改革的效果"之间的落差:分析一项自上而下的体制改革时,应追问——它松动的是哪一层控制(信息、经济、地方权力),而这一层控制原本承担着怎样的维稳功能?若答案是"信息垄断和中央计划本身就是维系体制合法性的支柱",那么局部改革极可能引发不可逆的连锁反应,而非渐进的可控转型。这一分析框架同样适用于评估其他威权体制在推行经济或政治自由化时面临的类似风险。</p>
+<p><strong>苏联解体</strong>指1991年苏维埃社会主义共和国联盟作为国家和国际法主体不复存在，原有的15个加盟共和国成为独立国家。戈尔巴乔夫1985年上台后推行改革，本意是挽救体制：“重组”（perestroika）旨在激活停滞的经济，“公开性”（glasnost）旨在借社会监督推动改革。结果却是旧的计划体制被打乱，新的市场机制未能建立，短缺加剧；言论放开又使历史问题和民族不满公开化。</p>
+<p>分析解体时，应区分三类原因：</p>
+<li><strong>长期结构因素</strong>：经济停滞、军费负担沉重、多民族矛盾。</li>
+<li><strong>中期催化因素</strong>：改革失序、1989年东欧剧变、1990年苏共放弃法定的权力垄断。</li>
+<li><strong>短期触发事件</strong>：1991年八一九政变及其失败。</li>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题</strong>：1991年3月的全民公投中，约76%的投票者赞成保留一个“革新的联盟”，为何苏联仍在年底解体？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>检查数据范围</strong>：波罗的海三国、格鲁吉亚、亚美尼亚和摩尔多瓦抵制公投，76%不能代表全部15个共和国的民意。</li>
+<li><strong>寻找其后的变化</strong>：8月，强硬派发动政变，试图阻止权力下放。政变约三天即告失败，苏共和联盟中央威信扫地，叶利钦领导的俄罗斯地位大升。</li>
+<li><strong>追踪决定性行动</strong>：12月1日，乌克兰公投以逾90%的支持率确认独立。12月8日，俄、乌、白三国领导人签署《别洛韦日协议》；21日，《阿拉木图宣言》扩大了独立国家联合体。25日戈尔巴乔夫辞职，26日最高苏维埃的共和国院宣布苏联停止存在。</li>
+<p><strong>结论</strong>：3月的民意并不能决定结局；政变改变了权力对比，各共和国领导层的选择随之改变。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>练习</strong>：有人认为“苏联解体完全是经济崩溃造成的”。请评价这一观点。</p>
+<p><strong>参考思路</strong>：先承认经济危机削弱了中央的合法性与财政能力；再指出它的解释限度：经济困难本身无法说明国家为何恰好沿加盟共和国边界分裂。这需要联系联邦制结构（各共和国已有领土、机构和名义上的退出权）、公开性激发的民族动员，以及俄罗斯与联盟中央的权力之争。较有力的论点是：<strong>经济危机造成脆弱性，政治改革打开行动空间，政变及精英抉择决定了解体的时机与方式。</strong></p>
+<p><strong>自测</strong>：假如没有八一九政变，新联盟条约按计划签署，结局可能有何不同？作答时请说明哪些矛盾可能缓解、哪些仍会存在，并注意反事实推论只能评估可能性，不能当作史实。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

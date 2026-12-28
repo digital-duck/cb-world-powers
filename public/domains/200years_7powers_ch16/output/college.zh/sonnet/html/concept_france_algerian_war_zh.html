@@ -6,11 +6,15 @@
 <title>France Algerian War | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="france-algerian-war">France Algerian War</h2>
-<p><strong>定义</strong></p>
-<p>阿尔及利亚战争(1954—1962)是法国现代史上代价最惨重的殖民战争。1954年11月1日,民族解放阵线(FLN)在阿尔及利亚多地同时发动袭击,拉开独立战争序幕。此时法国刚在$France\_Indochina\_Defeat$——1954年5月的奠边府战役——中遭受决定性失败,印度支那随即脱离法国控制。奠边府证明法国已无力以常规战争手段维持庞大殖民帝国,却也让法国精英阶层更加不愿再"丢失"阿尔及利亚:阿尔及利亚在法律上被视为法国本土的延伸(三个"省"),且居住着逾百万欧裔"黑脚"(pieds-noirs)定居者,这使阿尔及利亚问题比印度支那更具存在性威胁。</p>
-<p><strong>具体史实</strong></p>
-<p>战争造成的代价极其高昂:法方投入逾40万军队,阿尔及利亚一方估计有约30万至100万人死亡(法方统计约35万,阿尔及利亚官方数字更高),酷刑与集中安置("重新分组村")成为法军平叛的常规手段,这一事实经让·拉罗托诺将军等人事后证实并引发法国国内长期的道德争议。战争同时几乎导致法国本土爆发内战:1958年5月,阿尔及尔的定居者与部分军官发动政变式起义,迫使第四共和国垮台,戴高乐借机重返政坛并建立第五共和国。1961年,极端反对独立的"秘密军组织"(OAS)军官在阿尔及尔发动"将军政变"未遂,随后OAS在法国本土制造多起恐怖袭击乃至针对戴高乐本人的暗杀企图,法国社会一度濒临军事对抗边缘。</p>
-<p><strong>分析应用:为何战争无法避免"失败结局"</strong></p>
-<p>比较印度支那与阿尔及利亚两场战争,可以提炼出法国殖民撤退的核心逻辑:军事上的局部胜利(法军在阿尔及利亚战场上多数战役其实占据优势)并不能转化为政治上的可持续统治,因为殖民统治的合法性取决于本土公众与国际舆论能否长期容忍其代价。1962年3月《埃维昂协议》签署,阿尔及利亚获得独立,随即引发逾百万定居者在数月内仓皇撤回法国本土的"黑脚大迁徙",这一移民潮深刻重塑了此后数十年法国的社会结构与政治光谱,极右翼政治力量(包括让-玛丽·勒庞本人即为退伍军人)的兴起与这段历史直接相关。这提示我们分析任何撤退型冲突时,应关注战场胜负之外的政治承受力、国内分裂风险与移民后果,而非仅以军事结果判断"胜败"。</p>
+<p><strong>法国的阿尔及利亚战争</strong>（1954–1962）是阿尔及利亚民族解放阵线争取脱离法国统治的独立战争。它的特殊之处在于，阿尔及利亚在法律上不是普通殖民地，而是法国本土行政体系的延伸（设有省份），当地还住着约一百万欧裔定居者（“黑脚”），穆斯林人口则约九百万，政治权利长期不平等。因此，这场战争既是去殖民化战争，也是一场关于“法国究竟包括谁”的国内政治危机。</p>
+<p>分析它时，可以抓住四类行动者的目标与手段：民族解放阵线、法国政府、法国军队和定居者。</p>
+<h3 id="例题解析-1958年危机">例题解析：1958年危机</h3>
+<p><strong>问题：</strong> 一场海外战争为何能终结法兰西第四共和国？</p>
+<li><strong>背景：</strong> 政府更迭频繁，无力既赢得战争又推动政治解决。1957年阿尔及尔战役中，军队使用酷刑，使国内舆论进一步分裂。</li>
+<li><strong>触发：</strong> 1958年5月13日，定居者在阿尔及尔冲击政府机关，部分军官随即支持他们，担心巴黎会与民族解放阵线谈判。</li>
+<li><strong>升级：</strong> 叛乱方控制科西嘉，并威胁向巴黎空降部队，内战迫在眉睫。</li>
+<li><strong>结果：</strong> 戴高乐复出组阁，新宪法经公投通过，建立了总统权力更强的第五共和国。</li>
+<p><strong>结论：</strong> 战争是压力来源，军队不服从文官政府是直接危机，而第四共和国的制度弱点使它无法化解危机。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>问题：</strong> 支持“法属阿尔及利亚”的人帮助戴高乐上台，他为何最终接受独立？</p>
+<p><strong>解题方法：</strong> 比较各项选择的代价，再用时间线检验。</p>
+<li><strong>军事上：</strong> 法军取得不少战场优势，却无法消除民族主义的群众基础。</li>
+<li><strong>政治上：</strong> 完全融合意味着给予数百万穆斯林平等公民权与代表权，许多定居者和本土民众难以接受。</li>
+<li><strong>外交与经济上：</strong> 战争损害法国的国际形象，并消耗大量资源。</li>
+<p>时间线显示政策逐步转向：1959年戴高乐提出“自决”；1961年公投支持这一方向，部分将领随后政变失败；极端组织“秘密军组织”转向恐怖暴力；1962年签订《埃维昂协议》，阿尔及利亚经公投独立。</p>
+<p>独立前后，约百万欧裔及犹太居民离开。许多曾为法军效力的阿尔及利亚人（“哈基”）却未获充分保护，遭到报复。</p>
+<p><strong>迁移练习：</strong> 有人说“法国只是因为打了败仗才撤离”。请区分军事胜负与政治胜负，并分别举出一条支持证据和一条限制条件，评价这一说法。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

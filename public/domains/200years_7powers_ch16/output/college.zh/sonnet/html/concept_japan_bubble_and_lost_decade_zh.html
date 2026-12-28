@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan Bubble And Lost Decade | 200Years 7Powers Ch16</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{padding:40px 24px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="japan-bubble-and-lost-decade">Japan Bubble And Lost Decade</h2>
+<p><strong>定义。</strong>日本泡沫经济指20世纪80年代后期股价与地价远超基本面的暴涨。泡沫在90年代初破裂后，经济长期低迷，称为“失去的十年”。</p>
+<p>传导链条是：1985年《广场协议》推动日元大幅升值，出口承压；日本银行为托底经济，将贴现率从5%降至2.5%；宽松信贷流入股市和房地产，抵押品升值又支撑更多借贷。因此，《广场协议》是诱因之一，而非唯一原因，货币政策与金融监管同样关键。日经指数在1989年末接近39000点，1992年跌破15000点。</p>
+<p><strong>例题。</strong>用戈登增长模型估值，其中 $D$ 为下一期股息，$r$ 为要求回报率，$g$ 为股息长期增长率（$r>g$）：</p>
+$$P=\frac{D}{r-g}$$
+<p>以下为假设数据。设 $D=1$：</p>
+<li>初始时 $r=5\%$、$g=3\%$，得 $P=50$。</li>
+<li>利率下降使 $r=4\%$，得 $P=100$。</li>
+<li>政策收紧且预期转悲观，$r=5\%$、$g=1\%$，得 $P=25$。</li>
+<p>$r$ 仅下降1个百分点，价格便翻倍；随后从高点下跌75%。可见当 $r-g$ 很小时，估值对利率和预期极为敏感。</p>
+<p><strong>解题应用。</strong>某企业以价值100亿日元的土地作抵押，借款70亿日元。若地价下跌60%，企业为何即使仍有盈利，也可能停止投资？</p>
+<p>第一步，检查资产负债表。土地只值40亿日元，相对这笔贷款的缺口为 $70-40=30$ 亿日元。</p>
+<p>第二步，推断行为。企业会优先还债而非扩张；银行则面临抵押不足和不良贷款，放贷能力下降。众多企业同时如此，总需求随之萎缩，这就是“资产负债表衰退”。</p>
+<p>第三步，评估政策。由费雪方程的近似式，实际利率为</p>
+$$r_{\text{实}}\approx i-\pi^{e}$$
+<p>其中 $i$ 为名义利率，$\pi^{e}$ 为预期通胀率。即使 $i=0$，若 $\pi^{e}=-1\%$，实际利率仍约为 $1\%$。通缩会限制降息的效果，因此对策通常需要组合使用：处置不良贷款、向银行注资、财政支持，以及扭转通缩预期的货币政策。</p>
+<p><strong>练习：</strong>若上例地价只下跌20%，抵押品能否覆盖贷款？（能：$80>70$，但安全余量已从30亿缩至10亿日元。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

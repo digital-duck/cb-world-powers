@@ -6,11 +6,15 @@
 <title>Russia Soviet Interventions | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,15 +45,21 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="russia-soviet-interventions">Russia Soviet Interventions</h2>
-<p><strong>定义</strong></p>
-<p>苏联对外军事干预是指1945年后苏联为维持东欧社会主义阵营的政治控制、防止其"卫星国"脱离莫斯科轨道而采取的直接军事行动。这一模式的理论依据是1968年提出的"勃列日涅夫主义"("有限主权论")——即任何社会主义国家的内部变化,只要威胁到整个社会主义阵营的利益,苏联及其盟友便有权进行干预。这一原则实际上宣告:东欧国家的主权是有条件的,其上限由莫斯科划定。</p>
-<p><strong>具体案例分析</strong></p>
-<p>1956年匈牙利事件是第一次重大考验。纳吉·伊姆雷政府宣布匈牙利退出华沙条约组织并实行多党制,苏联随即出动约6万军队、数千辆坦克镇压,造成约2500名匈牙利人死亡、20万人逃亡西方。1968年"布拉格之春"中,捷共领导人杜布切克推行"带有人的面孔的社会主义"改革,放宽新闻审查、允许有限言论自由;苏联联合华约四国出兵20余万,一夜之间占领布拉格,改革被彻底逆转,杜布切克被解职。这两次干预都成功地在短期内恢复了苏联的控制,但也严重损害了苏联在国际共产主义运动及第三世界中的道德声望——尤其是布拉格之春后,西欧多国共产党公开谴责苏联,"欧洲共产主义"由此兴起,标志着国际共运内部的分裂。</p>
-<p>1979年入侵阿富汗则是代价最沉重的一次。苏联出兵支持阿富汗人民民主党政权,试图阻止亲西方或伊斯兰势力上台,却陷入长达十年的游击战泥潭。美国通过中央情报局的"旋风行动"向阿富汗抵抗组织("圣战者")提供毒刺导弹等军事援助,使苏联战机、直升机损失惨重。战争造成苏军约1.5万人死亡、致残人数更多,财政消耗估计每年高达数十亿卢布,同时国际社会普遍谴责,美国主导抵制1980年莫斯科奥运会。</p>
-<p><strong>问题解决应用</strong></p>
-<p>将三次干预并列分析可见一条清晰的因果链:每一次"成功"的镇压都以更高的资源与声望成本维持了短期控制,却未能解决根本矛盾——阵营内部对莫斯科模式的不满持续累积。阿富汗战争的失败尤其暴露出苏联国力的透支,直接削弱了戈尔巴乔夫上台后推行改革的资源基础,也使他在1989年东欧剧变中选择不再重演武力干预,这一政策转变(常称"辛纳屈主义"或对勃列日涅夫主义的放弃)成为苏联阵营瓦解的关键转折点之一。</p>
+<p><strong>苏联的军事干预</strong>，指苏联在冷战期间出兵他国，以维护亲苏政权和自身的势力范围。典型事件有三起：1956年的匈牙利、1968年的捷克斯洛伐克，以及1979至1989年的阿富汗战争。分析这类事件可以连问三个问题：<strong>莫斯科认为什么受到了威胁？采取了什么手段？付出了什么代价？</strong></p>
+<h3 id="例题解析-匈牙利-1956年">例题解析：匈牙利（1956年）</h3>
+<p><strong>威胁</strong>：群众起义后，纳吉政府推行多党政治，并宣布退出华沙条约组织、保持中立。这同时动摇了共产党的一党统治和苏联的军事同盟。</p>
+<p><strong>手段</strong>：11月4日，苏军大举进攻布达佩斯，镇压起义，扶植卡达尔政府。纳吉后来于1958年被处决。</p>
+<p><strong>代价</strong>：约2500名匈牙利人死亡，约20万人逃往国外。苏联保住了对匈牙利的控制，但国际形象严重受损，许多西方左翼人士也对它感到失望。</p>
+<p><strong>结论</strong>：短期军事目标达成，但这种服从主要靠武力维持，而非民众认同。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：有人认为：“阿富汗战争不过是1968年布拉格之春镇压行动的重演。”请评价这一说法。</p>
+<p><strong>第一步，找相同点。</strong> 两次行动中，苏联都是为了阻止局势朝不利于自己的方向发展，也都借军事力量更换了领导层。</p>
+<p><strong>第二步，比较条件。</strong> 1968年，杜布切克推行“带有人性面孔的社会主义”改革，但并未宣布退出华约。8月，以苏军为主的华约军队迅速占领全国，捷克斯洛伐克人以非暴力抵抗为主。事后提出的“勃列日涅夫主义”宣称，当某国的社会主义受到威胁时，其他社会主义国家有权干预。阿富汗则不是华约成员，当地山地广布，反政府武装长期进行游击战，并得到美国、巴基斯坦等国支持。</p>
+<p><strong>第三步，比较结果。</strong> 苏联对捷克斯洛伐克的控制又维持了约二十年；在阿富汗却陷入十年消耗战，约1.5万名苏军死亡，还招致经济制裁和1980年莫斯科奥运会遭抵制，最终撤军。</p>
+<p><strong>第四步，作出判断。</strong> 该说法只抓住了动机和手段的部分相似，忽略了抵抗方式、地理环境和外部援助的差异，因此并不成立。</p>
+<p><strong>迁移练习</strong>：请用上述三个问题比较匈牙利与捷克斯洛伐克，并思考：为什么“军事上成功”不等于“政治上成功”？作答时，应区分短期控制与长期合法性，并为每个判断提供至少一条史实证据。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

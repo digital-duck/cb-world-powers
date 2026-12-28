@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>France Recent Instability | 200Years 7Powers Ch16</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{padding:40px 24px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="france-recent-instability">France Recent Instability</h2>
+<p><strong>Definition.</strong> France's recent instability is the period of mass protest and legislative fragmentation under President Emmanuel Macron. The Yellow Vest (<em>gilets jaunes</em>) movement began in November 2018 against a fuel tax increase and widened into a broader revolt over living costs, inequality, and distrust of elites. Macron's alliance then lost its absolute majority in 2022. After a poor European election result in June 2024, he dissolved the National Assembly, and the snap election produced a <strong>hung parliament</strong>, in which no bloc holds a majority.</p>
+<p>The key institutional fact is that France is <em>semi-presidential</em>. The president is directly elected, but the prime minister and cabinet must survive in the National Assembly. With 577 seats, an absolute majority is</p>
+$$\left\lfloor \frac{577}{2} \right\rfloor + 1 = 289$$
+<p><strong>Worked example.</strong> After the 2024 election, the approximate blocs were:</p>
+<p>| Bloc | Seats | |---|---| | Left-wing New Popular Front | 180 | | Macron's centrist Ensemble | 160 | | National Rally and allies | 140 |</p>
+<p>Can any single bloc govern alone? No: even the largest is $289 - 180 = 109$ seats short.</p>
+<p>Can opponents bring down a centrist-led government? Under Article 49 of the constitution, a no-confidence motion needs a majority of the Assembly's members, so abstaining effectively helps the government. The left and the National Rally together have about $180 + 140 = 320 > 289$. They need not agree on an alternative, only on removing the incumbent. In December 2024, this happened to Prime Minister Michel Barnier after he forced through a social security budget measure without a final vote.</p>
+<p><strong>Problem-solving application.</strong> Suppose you are a new prime minister backed by the centrists and about 50 conservative allies. How do you survive?</p>
+<li><strong>Count your base:</strong> $160 + 50 = 210$, which is $79$ short of a majority.</li>
+<li><strong>Find the real constraint:</strong> You do not need 289 supporters. You need to keep the votes <em>against</em> you at 288 or fewer.</li>
+<li><strong>Identify a pivot:</strong> If the left and National Rally blocs total 320, at least $320 - 288 = 32$ of those members must decline to support censure.</li>
+<li><strong>Choose a concession:</strong> Target a group, such as the Socialists, with a policy it values enough to abstain.</li>
+<p>Sébastien Lecornu used this logic in 2025, offering to suspend Macron's contested 2023 pension reform to win Socialist restraint. The lesson generalizes: in a fragmented legislature, survival depends less on being the largest bloc than on preventing opponents from combining.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

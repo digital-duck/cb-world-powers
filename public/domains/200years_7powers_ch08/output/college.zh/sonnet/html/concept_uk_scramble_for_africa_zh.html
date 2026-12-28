@@ -6,11 +6,15 @@
 <title>Uk Scramble For Africa | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="uk-scramble-for-africa">Uk Scramble For Africa</h2>
-<p><strong>定义</strong></p>
-<p>"非洲争夺战"（Scramble for Africa）指1880年代至一战前，欧洲列强对非洲大陆展开的快速殖民瓜分。1884-1885年的柏林会议由德国首相俾斯麦召集，14个欧洲国家（含英、法、德、比、葡）与会，确立了"有效占领"原则——即一国须在当地建立实际行政存在才能主张主权，这直接加速了内陆瓜分的进程。会议召开时，非洲仅约10%的土地处于欧洲控制之下；到1914年，这一比例升至90%以上，仅埃塞俄比亚与利比里亚保持独立。英国借此巩固了"开罗到开普敦"的纵贯非洲战略，将埃及、苏丹、肯尼亚、罗得西亚与南非连成一片，但代价是与其他列强（尤其法国，1898年法绍达危机）及本土政权的持续摩擦。</p>
-<p><strong>具体案例</strong></p>
-<p>英国在南部非洲的扩张最终引发第二次布尔战争（1899-1902）。战争起因是德兰士瓦（南非共和国）与奥兰治自由邦这两个布尔人共和国发现了丰富的金矿与钻石矿，英国殖民大臣张伯伦与开普殖民地总理塞西尔·罗德斯意图将其并入英帝国。战事初期英军屡遭布尔游击战术重创，被迫投入近45万兵力（对阵约8.8万布尔战斗人员），耗资超过2亿英镑。英国采取焦土政策并设立集中营关押布尔平民，导致约2.8万布尔妇孺（多为儿童）及约2万非洲黑人死于营中疾病与饥饿，这一做法在国际舆论中引发强烈谴责，严重损害英国"文明帝国"的自我形象。</p>
-<p><strong>问题解决应用</strong></p>
-<p>学生应分析：柏林会议的"有效占领"规则为何反而加剧而非平息列强冲突？答案在于该规则将殖民竞争从谈判桌转移到实地抢占——谁先派兵、建站、签约，谁就占先，这促使英、法、德在尼日尔河、刚果盆地、东非高原展开近乎同步的军事化推进。进一步比较：法绍达危机（1898）通过外交谈判和平解决，而布尔战争却升级为全面战争，差异何在？关键在于法绍达涉及的是英法两个欧洲列强之间的势力范围划界，双方均有节制冲突升级的外交动机；而布尔战争则是英国试图直接吞并两个已建立主权的布尔人国家并夺取其矿产资源，布尔人别无退让空间，只能诉诸武力抵抗。这提示我们：殖民冲突的烈度往往取决于被瓜分一方是否拥有可谈判的外交筹码，而非仅取决于殖民者的军事优势。</p>
+<p><strong>英国瓜分非洲</strong>是指19世纪后期，英国在与法、德等列强的竞争中，迅速扩大对非洲领土控制的过程。其动机包括保护经苏伊士运河通往印度的航线、获取资源与市场，以及遏制对手。1884—1885年的柏林会议没有直接划定整个非洲的版图，而是为列强竞争订立规则。其中的“有效占领”原则要求，在非洲海岸新占领土地的国家须建立足以维护既得权利的管理权威。非洲各政治体则没有代表出席。</p>
+<h3 id="例题分析-第二次布尔战争">例题分析：第二次布尔战争</h3>
+<p><strong>问题：</strong>英国赢得了第二次布尔战争（1899—1902），为什么这仍是一场代价高昂的胜利？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找原因：</strong>布尔人是南非荷兰裔等欧洲移民的后代。1886年发现大金矿后，德兰士瓦的战略与经济价值大增，英国与布尔共和国在控制权和外来移民政治权利上的矛盾激化。</li>
+<li><strong>列收益：</strong>英国吞并了德兰士瓦和奥兰治自由邦，巩固了在南部非洲的优势。</li>
+<li><strong>算代价：</strong>英帝国先后投入约45万兵力，耗资超过2亿英镑，却长期难以平息游击战，暴露出军事上的紧张与不足。</li>
+<li><strong>评声誉：</strong>英军实行焦土政策，并把平民关入集中营。约2.8万名布尔平民死亡，其中多数是儿童；另有至少约1.4万名非洲人死于营中。这招致国内外强烈批评。</li>
+<p><strong>结论：</strong>领土扩张是实际收益，但财政、人道与声誉代价显示，军事胜利并不等于帝国地位更加稳固。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到“某次帝国扩张是否成功”一类问题，可按“目标—收益—代价—长期影响”四步作答，并区分短期与长期。</p>
+<p><strong>练习：</strong>“第二次布尔战争表明英国实力强盛。”你在多大程度上同意？</p>
+<p><strong>参考思路：</strong>部分同意。英国能远距离调动大量兵力并最终取胜，体现了雄厚的帝国资源；但以巨大优势仍苦战近三年，又说明其力量有明显限度。战后，军队改革受到重视，外交孤立的风险也更受关注。1902年的英日同盟和1904年的英法协约可以作为延伸证据，但它们还受到远东与欧洲局势等因素推动，不能简单归因于这场战争。</p>
+<p>写作时应避免只罗列史实：每条证据后都要说明它支持“强盛”还是“局限”，最后给出有条件的判断。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

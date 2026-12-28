@@ -6,11 +6,15 @@
 <title>France Fifth Republic Eu Integration | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,19 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="france-fifth-republic-eu-integration">France Fifth Republic Eu Integration</h2>
-<p><strong>定义</strong></p>
-<p>1958年是法国现代史上的分水岭。当时法国深陷阿尔及利亚战争,巴黎的第四共和国因内阁频繁更迭、无力应对殖民地危机而濒临瘫痪,军方甚至一度威胁在阿尔及尔和本土发动政变。夏尔·戴高乐将军应召复出,主导制定新宪法,于1958年9月经公投通过,建立第五共和国——一个大幅加强总统权力、削弱议会党争空间的半总统制体制。与此同时,法国并未把国家复兴的赌注押在保住殖民帝国上,而是转向了欧洲一体化:1957年《罗马条约》签署,法国与联邦德国、意大利、荷兰、比利时、卢森堡共同创立欧洲经济共同体(EEC)。这两件事——政治体制的重塑与经济共同体的加入——几乎同步发生,共同标志着法国战略重心从"帝国"转向"欧洲"。</p>
-<p><strong>具体案例</strong></p>
-<p>对比两种可能的道路能说明这一转折的分量。法国若继续死守阿尔及利亚(1954年时已有近百万欧裔定居者,战争最终造成数十万人死亡),将持续消耗财政与兵力,并使法国在国际上日益孤立。而《罗马条约》签订后,法国转而借助关税同盟与共同农业政策(CAP),在保护本国农业和重工业的同时,获得了西德等国的市场准入。1962年阿尔及利亚独立后,法国得以将资源集中投入国内现代化与欧洲市场整合,这正是后来"辉煌三十年"(Trente Glorieuses)经济高速增长的重要制度基础之一。戴高乐本人虽对超国家机构心存警惕(1965年"空椅危机"即是例证),但他从未退出EEC——这说明即便对主权高度敏感的戴高乐主义,也认定欧洲经济一体化对法国利大于弊。</p>
-<p><strong>应用与思考</strong></p>
-<p>理解这一转折,关键在于抓住因果链条:殖民地危机(阿尔及利亚战争)削弱了旧宪制→旧宪制的失败催生了更集权、更稳定的第五共和国→稳定的新政权有能力做出战略取舍,将资源从帝国维系转向区域经济整合。练习:比较法国与英国在1950年代末的选择——英国当时拒绝加入EEC(直至1973年才入盟),仍试图通过英联邦维系全球影响力。请依据两国各自的GDP增长率、贸易结构变化等证据,评估"放弃殖民优先、押注区域一体化"这一战略选择,在多大程度上解释了法德两国此后在欧洲经济事务中话语权的相对上升。</p>
+<p><strong>定义</strong>：“法兰西第五共和国与欧洲一体化”指战后法国的双重转型：对内重建国家权力结构，对外把经济复兴逐步锚定在欧洲共同市场上，而非主要依靠维系殖民帝国。</p>
+<p>时间顺序很关键。1957年3月，<strong>第四共和国</strong>政府签署《罗马条约》，法国成为欧洲经济共同体的六个创始国之一，条约于1958年1月生效。同年5月，阿尔及利亚危机激化，戴高乐重返政坛；10月，第五共和国宪法颁布，行政权尤其是总统权力大为增强。因此，欧洲经济共同体并非戴高乐创建的，而是由他接手并加以利用。</p>
+<p>这一转向也不是一夜完成的。《罗马条约》仍对阿尔及利亚和海外领地作了安排，说明当时的决策者设想欧洲与帝国可以并存。直到1962年《埃维昂协议》签署、阿尔及利亚独立，重心向欧洲的转移才更加明朗。</p>
+<p><strong>例题</strong>：“戴高乐支持欧洲经济共同体，说明他支持超国家的欧洲联邦。”请评价这一判断。</p>
+<li><strong>拆分概念</strong>：参与经济一体化，不等于同意让渡政治主权。</li>
+<li><strong>寻找支持性证据</strong>：戴高乐政府履行关税同盟义务，并推动建立有利于法国农业的共同农业政策。</li>
+<li><strong>寻找反证</strong>：1965至1966年的“空椅子危机”中，法国抵制部长理事会会议，反对扩大超国家权限和多数表决。1966年的“卢森堡妥协”使成员国在重大利益问题上实际保有否决空间。</li>
+<li><strong>结论</strong>：原判断不成立。更准确的说法是：戴高乐接受服务于法国利益的一体化，主张“多国组成的欧洲”。</li>
+<p><strong>解题应用</strong>：遇到“某国为何推动或阻挠一体化”一类问题，可依次检验经济收益、主权代价和地缘战略三个维度。</p>
+<p><strong>练习</strong>：戴高乐为何在1963年否决英国加入欧洲经济共同体？</p>
+<p><strong>参考分析</strong>：经济上，英国与英联邦的贸易联系可能冲击共同农业政策；战略上，戴高乐担心英国密切的对美关系会扩大美国在欧洲的影响，并削弱法国的领导地位。主权维度在此不是主要理由，因为英国本身同样对超国家体制有所保留。可见，戴高乐反对的不只是“超国家化”，还包括他认为不利于法国主导权的扩员。好的史学论证应当区分各项动机，而不是用“亲欧”或“反欧”一词概括。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

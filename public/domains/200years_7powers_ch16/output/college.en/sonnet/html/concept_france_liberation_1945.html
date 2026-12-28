@@ -6,11 +6,15 @@
 <title>France Liberation 1945 | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,11 +45,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="france-liberation-1945">France Liberation 1945</h2>
-<p>By 1945, France had regained its sovereignty but not its footing. Four years of occupation, forced requisitions, and Allied bombing had wrecked its rail network, ports, and industrial base; national income stood at roughly half its 1938 level, and food and coal shortages persisted well past VE Day. The political vacuum left by the collapse of the Vichy regime was filled provisionally by Charles de Gaulle's Government of National Unity, but the deeper question — what kind of republic should replace the discredited Third Republic — remained unsettled. In October 1945, French voters elected a Constituent Assembly and, in the same referendum, decisively rejected returning to the pre-war constitutional order, mandating a rewritten frame of government that would become the Fourth Republic in 1946.</p>
-<p>This moment illustrates a recurring pattern in postwar reconstruction: material collapse and constitutional redesign happen simultaneously, and each constrains the other. Rebuilding steel mills and rail lines required a functioning, legitimate state to coordinate investment and labor; but designing that state's institutions required political factions — Gaullists, Communists, and Socialists prominent among them — to negotiate while the economy they depended on for leverage and legitimacy was still in ruins. France's empire in Indochina and West/North Africa complicated this further: colonial resources and manpower were treated by Paris as assets essential to national recovery, even as nationalist movements in those territories increasingly viewed 1945 as their own moment for independence rather than continued subordination to a rebuilding metropole.</p>
-<p>A useful way to analyze this kind of situation is to separate it into three linked problems that any liberated or post-conflict state faces: (1) restoring physical and economic capacity, (2) establishing a legitimate political order, and (3) resolving the status of dependent or contested territories. Applying this framework to France in 1945: the Monnet Plan (from 1946) addressed problem (1) through centralized investment in coal, steel, and electricity; the 1946 constitutional referendum addressed problem (2), though it produced a Fourth Republic criticized for chronic cabinet instability; and problem (3) was left largely unresolved, setting up the First Indochina War (from 1946) and, later, the Algerian War. Recognizing that these three problems were tackled unevenly — economic and constitutional questions prioritized over colonial ones — helps explain why French decolonization became so protracted and violent compared with, say, British withdrawal from India in the same period.</p>
+<p><strong>Definition.</strong> The Liberation of France was the ending of German occupation and of the collaborationist Vichy regime, mainly through Allied and French operations from June 1944 to May 1945. Paris was freed in August 1944, but some Atlantic ports remained in German hands until May 1945. Liberation restored French sovereignty, but it did not settle who should govern, how to rebuild, or what would become of the empire.</p>
+<p>To analyze this moment, separate three linked problems:</p>
+<li><strong>Economic:</strong> wrecked transport, shortages of food and coal, inflation, and continued rationing.</li>
+<li><strong>Political:</strong> the Third Republic was discredited, while Charles de Gaulle, the Communists, and other Resistance forces held competing visions.</li>
+<li><strong>Imperial:</strong> leaders looked to the empire to restore great-power status just as colonial peoples demanded rights or independence.</li>
+<p><strong>Worked example: Reading the October 1945 vote.</strong> <em>Question:</em> Did French voters agree on a new political order?</p>
+<li><strong>Identify what was rejected.</strong> About 96 percent voted for the new assembly to draft a constitution, effectively ending the Third Republic. Women participated, in their first national election.</li>
+<li><strong>Examine who won.</strong> The Communists, Socialists, and the Christian democratic Popular Republican Movement each won roughly a quarter of the vote.</li>
+<li><strong>Draw the inference.</strong> Agreement on abandoning the old system did not mean agreement on its replacement.</li>
+<p>The later record supports this conclusion. De Gaulle resigned in January 1946, voters rejected one draft constitution in May, and they narrowly approved a second in October, with many abstaining. The result was the Fourth Republic.</p>
+<p><strong>Problem-solving application.</strong> <em>Why might a government committed to freedom at home use force to retain colonies?</em> Build an answer from motives, evidence, and consequences.</p>
+<li><strong>Motive:</strong> After the defeat of 1940, many French leaders saw the empire as essential to national prestige and power.</li>
+<li><strong>Evidence:</strong> In May 1945, French forces and settlers killed thousands of Algerians in repression around Sétif and Guelma, following an uprising in which about a hundred Europeans died. In September, Ho Chi Minh declared Vietnam independent, but France sought to regain control.</li>
+<li><strong>Consequence:</strong> Full-scale war began in Indochina in late 1946, adding heavy costs during reconstruction. Algeria's war followed in 1954.</li>
+<p>A strong conclusion is that "liberation" had different meanings depending on political status: ending foreign occupation in France did not bring self-determination to the empire.</p>
+<p><strong>Try it:</strong> Which constrained France most in 1945: economic damage, political division, or imperial commitments? Choose one, support it with two pieces of evidence, and explain how it worsened another. Then state what evidence would change your judgment.</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

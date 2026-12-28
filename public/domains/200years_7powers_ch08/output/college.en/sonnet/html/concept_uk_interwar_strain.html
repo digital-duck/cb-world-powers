@@ -6,11 +6,15 @@
 <title>Uk Interwar Strain | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,12 +45,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="uk-interwar-strain">Uk Interwar Strain</h2>
-<p>By 1918 Britain had won the war but not the peace it needed to sustain a global position built on the assumption of unmatched naval and financial dominance, established through the alliances and commitments described in $\text{uk\_entente\_and\_wwi}$. The two decades that followed were defined not by a single crisis but by a compounding mismatch between Britain's remaining obligations abroad and its shrinking capacity to fund or enforce them.</p>
-<p>The Great Depression, beginning in 1929, is the clearest illustration of that mismatch. British industrial output and exports had never fully recovered from the war, and the collapse in world trade after the Wall Street crash hit sectors like shipbuilding, coal, and textiles especially hard, pushing unemployment above 20 percent in some regions by 1932. A government already carrying heavy war debt and pension obligations had little fiscal room to rearm, modernize its fleet, or project force in the way the pre-1914 Royal Navy once had. Every pound spent on domestic relief was a pound not spent on deterring a resurgent continental power.</p>
-<p>That constraint shaped the diplomatic choices of the late 1930s. When Hitler demanded the Sudetenland in 1938, Britain's Prime Minister Neville Chamberlain chose negotiation at the Munich Conference over confrontation, ceding the territory in exchange for a promise of peace. Appeasement is often taught as a moral failure of judgment, but it is better understood as a rational response to a real constraint: Britain lacked the rearmed military and the economic surplus to fight a two-front commitment across Europe and its empire simultaneously. Chamberlain was buying time, not just avoiding conflict.</p>
-<p>The problem-solving lesson here is about reading foreign policy as constrained optimization rather than simple choice. When you evaluate a historical decision like Munich, ask what resources were actually available, not just what values were being weighed. Britain's leaders were not choosing appeasement over resolve in the abstract; they were choosing it because the economic base for resolve had eroded since 1918. That framework extends beyond this case: any state's diplomatic posture in the following section's German revival is legible only once its underlying economic strength is measured, not assumed.</p>
+<p><strong>Britain's interwar strain</strong> was the widening gap between its global commitments and the economic strength available to pay for them between 1919 and 1939. It emerged from the First World War still holding a vast empire, but with a heavy national debt, lost export markets, and struggling staple industries such as coal, cotton and shipbuilding. Returning to the gold standard in 1925 at the prewar rate of $4.86 per pound made exports expensive. The Great Depression then pushed unemployment to nearly 3 million and forced Britain off gold in 1931.</p>
+<h3 id="worked-example-the-weight-of-war-debt">Worked example: the weight of war debt</h3>
+<p>The change in the ratio of debt to national income, $b$, is approximately</p>
+$$\Delta b \approx (r - g)\,b - s$$
+<p>where $r$ is the interest rate on the debt, $g$ is the growth rate of nominal national income, and $s$ is the primary surplus (revenue minus non-interest spending) as a share of national income.</p>
+<p>Take rounded, illustrative values for the 1920s: $b = 1.7$, $r = 0.045$, and $g = 0$. To keep the ratio from rising, set $\Delta b = 0$:</p>
+$$s = (r - g)\,b = (0.045)(1.7) \approx 0.077$$
+<p>Britain needed to raise nearly 8% of national income above its non-interest spending just to stand still. With falling prices, $g$ could turn negative, making the burden even heavier.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> It is 1937. Germany is rearming, Italy is hostile in the Mediterranean, and Japan threatens Asian possessions. Why not simply outspend all three?</p>
+<p><strong>Approach:</strong> Identify the constraints and trace their trade-offs.</p>
+<li><strong>Borrowing:</strong> Heavy new debt could raise interest costs and weaken confidence in the pound.</li>
+<li><strong>Taxes and industry:</strong> Higher taxes or diverting factories to arms could damage the fragile recovery and exports.</li>
+<li><strong>Reserves:</strong> Imports for rearmament drained the gold and dollars needed to survive a long war.</li>
+<p><strong>Conclusion:</strong> The Treasury treated economic stability as a "fourth arm of defence." Rearmament proceeded, favouring air defence and the navy over a large army. At Munich in 1938, economic weakness was one reason to buy time, alongside public dread of war, military unreadiness, doubtful allied support, and Neville Chamberlain's belief that German grievances could be settled. Strain narrowed Britain's choices but did not dictate them.</p>
+<p><strong>Try it:</strong> Recalculate $s$ with $g = 0.03$. You should get about 2.6%. Explain why growth would have eased the choice between debt repayment and defence.</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -6,11 +6,15 @@
 <title>Uk Suez And Raj | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,11 +45,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="uk-suez-and-raj">Uk Suez And Raj</h2>
-<p>By the mid-1870s, Britain's global dominance rested on a paradox: the empire's wealth flowed through commercial and financial instruments, but its security depended on hard territorial and infrastructural control. Two events in consecutive years reveal how Britain converted economic leverage into direct sovereignty. In 1875, Prime Minister Benjamin Disraeli arranged for the British government to purchase Egypt's 44% shareholding in the Suez Canal Company from the financially distressed Khedive Ismail, using a £4 million loan from the Rothschild banking house. In 1876, Parliament passed the Royal Titles Act, and Queen Victoria was proclaimed Empress of India — a title designed to place the Crown above the princely rulers of the subcontinent and to answer Russian imperial prestige with an equivalent claim.</p>
-<p>These moves were not isolated gestures; they were structurally linked. The Suez Canal, opened in 1869, cut the sea route between Britain and India from roughly three months around the Cape of Good Hope to about three weeks. India was the empire's most valuable possession — supplying raw cotton, tea, and a standing army that Britain deployed across the empire at India's own expense. Controlling the canal meant controlling the artery that made rapid military and commercial access to India possible. Owning shares in the canal company gave Britain a formal voice in its governance, which mattered because the canal's neutrality could not be assumed to survive a crisis; a decade later, Britain would occupy Egypt outright (1882) partly to secure that same route.</p>
-<p>The problem this section asks you to work through is one of strategic logic rather than mathematics: given a dominant power whose core asset (India) is separated from the metropole by a chokepoint (Suez), what forms of control — commercial ownership, military basing, or annexation — best secure that asset, and at what cost? Britain's 1875 answer was financial: acquire a stake rather than annex the canal outright, minimizing military exposure while gaining leverage. Its 1876 answer was symbolic and administrative: elevate India's status within the imperial hierarchy to deter both internal separatist sentiment and external rivals. Together, the canal shares and the imperial title illustrate a recurring pattern in the study of empire — that securing a periphery often requires simultaneous investment in the connecting infrastructure and in the political legitimacy that justifies holding the periphery at all.</p>
+<p><strong>Suez and the Raj</strong> refers to two linked moves under Prime Minister Benjamin Disraeli. In 1875 Britain bought the Egyptian ruler's shares in the Suez Canal Company, and the Royal Titles Act of 1876 made Queen Victoria Empress of India. The first secured a stake in the route to Asia; the second proclaimed Britain's authority at its destination.</p>
+<p>Both are easy to overstate. The shares did not give Britain majority ownership or military control of the canal, which came within its grasp with the occupation of Egypt in 1882. The new title did not begin direct rule either, since the Crown had taken over India from the East India Company in 1858.</p>
+<h3 id="worked-example-why-the-canal-mattered">Worked example: why the canal mattered</h3>
+<p>Approximate sea distances from London to Bombay are 10,700 nautical miles around the Cape of Good Hope and 6,200 through Suez. For a ship averaging $v = 10$ knots (nautical miles per hour), travel time in days over distance $d$ is $t = \frac{d}{24v}$.</p>
+$$
+t_{\text{Cape}} = \frac{10700}{240} \approx 44.6 \qquad t_{\text{Suez}} = \frac{6200}{240} \approx 25.8
+$$
+<p>The canal saves about 19 days, or 42% of the voyage, ignoring coaling stops and canal delays. Troops, officials, mail and goods could move much faster between Britain and its most valuable imperial possession.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Britain acquired 176,602 of the company's 400,000 shares for about £4 million. A student concludes, "Britain now controlled the canal." Evaluate the claim.</p>
+<p><strong>Step 1: Test ownership.</strong></p>
+$$
+\frac{176602}{400000} \approx 44\%
+$$
+<p>This made the British government the largest single shareholder, but not the majority owner.</p>
+<p><strong>Step 2: Separate kinds of power.</strong> Ask who owned shares, who managed operations and who could defend the territory. The company remained French-led, and Egypt was still outside British occupation.</p>
+<p><strong>Step 3: Judge the strategic effect.</strong> The purchase gave Britain political influence and a direct interest in Egypt's stability. That interest helps explain later intervention, although Egypt's debt crisis and nationalist unrest also drove the events of 1882.</p>
+<p><strong>Conclusion:</strong> "Britain gained a major stake and greater influence" is defensible; "Britain controlled the canal in 1875" is not.</p>
+<p><strong>Try it:</strong> Does the 1876 title show a change in how India was governed, or in how British rule was presented? Support your answer using 1858, then consider what the title signalled to Indian princes and rival empires such as Russia.</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

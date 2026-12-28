@@ -6,11 +6,15 @@
 <title>Germany Wirtschaftswunder | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -38,13 +46,35 @@ section:first-of-type{border-top:none;padding-top:0}
   <main>
     <h2 id="germany-wirtschaftswunder">Germany Wirtschaftswunder</h2>
 <p><strong>定义</strong></p>
-<p>"经济奇迹"（Wirtschaftswunder）指西德在1948年货币改革至1960年代初这段时期内出现的高速经济增长。1948年6月,盟军占领当局在西部占领区推行货币改革,以新发行的德国马克取代已严重贬值的帝国马克,并同时废除纳粹时期遗留的价格管制。经济部长路德维希·艾哈德(Ludwig Erhard)顶住盟军部分官员的反对,坚持推行自由市场改革,允许价格由供求决定。改革当日,商店货架上一夜之间摆满了此前被囤积的商品——这一现象后来被反复引用为价格机制释放生产与流通动力的实例。此后十余年间,西德国内生产总值年均增长率长期保持在8%左右,失业率从1950年的约11%降至1960年前后不足1%,西德一跃成为西欧最大经济体。</p>
-<p><strong>具体案例</strong></p>
-<p>1955年西德加入北约,获得美国安全保障,从而将本国有限的财政资源集中投入民用工业与基础设施,而非承担独立的大规模军备开支——这与同期在军备与民生之间艰难取舍的部分西方国家形成对比。1957年,西德联合法国、意大利及荷比卢三国签署《罗马条约》,创立欧洲经济共同体(EEC),为西德工业品打开了关税逐步取消的西欧统一市场。钢铁、化工、汽车(如大众汽车)等出口导向型产业借此迅速扩张,西德出口额从1950年的约82亿马克增至1960年的近500亿马克。</p>
-<p><strong>问题解决应用</strong></p>
-<p>面对"战败国如何在十余年内重建为经济强国"这一历史问题,分析应聚焦三个相互支撑的机制,而非归因于单一因素:第一,美国马歇尔计划(1948–1952年间对西德提供约14亿美元援助)提供了初始资本;第二,艾哈德的货币与价格改革消除了计划经济的扭曲,恢复了市场信号功能;第三,北约与欧共体的双重制度安排,分别降低了防务负担、扩大了出口市场。评估类似的"战后重建"案例时(如日本战后经济复兴),应逐一核对这三类机制——外部资本注入、国内制度改革、区域安全与市场安排——是否同时具备,而不能简单套用"援助即成功"的因果假设。</p>
+<p>“经济奇迹”（Wirtschaftswunder）指联邦德国在二战战败后，于20世纪50年代实现的高速增长。到50年代末，它已从废墟中崛起为西欧最大的经济体。主要推动因素包括：</p>
+<li><strong>制度改革</strong>：1948年发行德国马克，艾哈德推动放开大部分价格管制，并逐步确立“社会市场经济”。</li>
+<li><strong>外部条件</strong>：马歇尔计划提供援助，1953年《伦敦债务协定》大幅减轻债务负担，朝鲜战争又扩大了对德国工业品的需求。</li>
+<li><strong>供给基础</strong>：大量难民和东部移民带来劳动力，残存及重建的工业产能得到利用。</li>
+<li><strong>政治与市场整合</strong>：1955年加入北约，1957年作为创始成员签署条约建立欧洲经济共同体（1958年生效）。</li>
+<p><strong>例题：计算年均增长率</strong></p>
+<p>设联邦德国1950年实际GDP指数为100，1960年约为220（近似值）。求年均增长率 $g$。</p>
+<p>增长是逐年复合的，因此：</p>
+$$
+g=\left(\frac{Y_{1960}}{Y_{1950}}\right)^{\frac{1}{10}}-1=2.2^{0.1}-1\approx 8.2\%
+$$
+<p>注意不能用 $120\%/10=12\%$，这样会忽略复利效应。按此速度，产出翻一番所需时间为：</p>
+$$
+T=\frac{\ln 2}{\ln(1+g)}\approx 8.8\ \text{年}
+$$
+<p>作为对比，若年增长率只有 $2.5\%$，十年后指数仅约为128。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题一：</strong> 同期人口从约5000万增至约5540万，人均GDP的年均增长率是多少？</p>
+<p>人口年均增长率为 $n=(5540/5000)^{0.1}-1\approx 1.0\%$，因此人均增长率为：</p>
+$$
+g_{\text{人均}}=\frac{1+g}{1+n}-1\approx 7.1\%
+$$
+<p>可见这一奇迹并非只是“人多了，产出自然增加”，平均每人的产出也在迅速提高。</p>
+<p><strong>问题二：</strong> 有人认为“加入北约和欧共体引发了经济奇迹”。这一说法成立吗？</p>
+<p>分析因果关系时，首先要检验时间顺序：高速增长在50年代初已经出现，早于1955年和1958年，所以这两件事不可能是增长的<strong>起因</strong>。更稳妥的结论是，它们巩固了安全环境，扩大了出口市场，帮助增长<strong>持续</strong>下去。</p>
+<p><strong>问题三：</strong> 为什么高增长没有永远延续？</p>
+<p>战后初期，重建受损资本、引进先进技术、把闲置劳动力投入生产，回报都很高。随着经济接近技术前沿、失业率降至很低水平，这类“追赶”空间逐渐缩小，增速自然放缓。因此，不能把50年代的增长率直接外推到未来。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

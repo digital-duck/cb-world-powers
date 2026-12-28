@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>France Recent Instability | 200Years 7Powers Ch16</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{padding:40px 24px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="france-recent-instability">France Recent Instability</h2>
+<h3 id="定义">定义</h3>
+<p><strong>法国近期政治不稳定</strong>，指马克龙任内社会抗议激烈、议会碎片化、政府频繁更迭的局面。它有两个关键节点：</p>
+<li><strong>黄背心运动（2018–2019年）</strong>：由燃油税上调引发，扩展为对生活成本和社会不平等的抗议。政府最终取消该次加税，并推出补助措施。这是议会之外的压力。</li>
+<li><strong>2024年提前选举</strong>：马克龙在欧洲议会选举失利后解散国民议会，结果形成“悬浮议会”，即没有任何阵营取得绝对多数。这是议会内部的僵局。</li>
+<p>国民议会共577席，绝对多数门槛为</p>
+$$
+\left\lfloor \frac{577}{2} \right\rfloor + 1 = 289
+$$
+<p>依据宪法第49条，不信任动议须获全体议员过半数支持才能通过，只计赞成票。因此，少数派政府不必赢得多数支持，只需避免反对者凑够多数。</p>
+<h3 id="例题">例题</h3>
+<p>2024年选举后，左翼联盟约180席，总统阵营约160席，极右翼国民联盟及其盟友约140席，其余属于其他党派。假设由中间派组阁，左翼提出不信任动议，各阵营内部投票一致，政府能否存续？</p>
+<p><strong>解：</strong></p>
+<li>若只有左翼赞成：$180 < 289$，动议失败。</li>
+<li>若极右翼也赞成：$180 + 140 = 320 \geq 289$，政府倒台。</li>
+<p>可见，尽管国民联盟席位最少，却能决定政府存亡，是“关键少数”。现实正是如此：2024年12月，左翼与国民联盟联手，以331票推翻了巴尼耶政府。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析此类问题可分三步：确定门槛，计算各种投票组合，再判断哪一方有动机改变立场。</p>
+<p><strong>练习：</strong> 沿用上述席位。政府若想不依赖国民联盟而存续，可争取左翼中的社会党（约65席）不支持动议。这样够吗？</p>
+<p><strong>分析：</strong> 假设其他党派都不赞成动议，则赞成票为</p>
+$$
+(180 - 65) + 140 = 255 < 289
+$$
+<p>政府可以存续。但若其他党派中有至少34人赞成，结论就会逆转。这说明谈判既要争取大党，也要留住小党。2025至2026年间，勒科尔尼政府就以暂缓养老金改革换取社会党的容忍，从而通过了预算。</p>
+<p>需要注意，席位计算只能说明哪些结果<strong>可能</strong>发生，不能解释各党<strong>为何</strong>如此选择。后者还须考虑选民压力、财政赤字以及2027年总统选举前的策略博弈。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

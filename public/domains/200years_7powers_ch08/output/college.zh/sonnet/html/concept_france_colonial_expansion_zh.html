@@ -6,11 +6,15 @@
 <title>France Colonial Expansion | 200Years 7Powers Ch08</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="france-colonial-expansion">France Colonial Expansion</h2>
-<p><strong>定义</strong></p>
-<p>19世纪最后二十年，法国在遭受1870—1871年普法战争惨败、割让阿尔萨斯—洛林之后，将扩张的野心从欧洲大陆转向海外。这一转向并非偶然：军事家茹费理（Jules Ferry）等人主张，殖民地能够弥补法国在欧洲地缘政治中的相对弱势——提供原料、市场、兵源和"大国地位"的象征。这就是"法兰西第二帝国式野心"（france_second_empire_ambition）在共和体制下的延续：帝制虽然终结，但通过海外扩张重塑大国声望的冲动并未消失。到1890年代末，法国已建立起仅次于大英帝国的第二大殖民帝国，殖民地总面积约达1000万平方公里，人口约5000万。</p>
-<p><strong>具体案例</strong></p>
-<p>法国扩张的两大支柱是印度支那与非洲。在印度支那，法国于1858年即以保护天主教传教士为由介入越南，1862年迫使越南割让南圻（交趾支那）；1883—1885年的中法战争后，法国确立对整个越南和柬埔寨的保护权，1893年又通过战争迫使暹罗（泰国）割让老挝，至此形成"法属印度支那联邦"。在非洲，法国以阿尔及利亚为跳板，向西非和北非推进：1881年占领突尼斯，1880年代起深入塞内加尔、马里、几内亚等西非内陆，最终在1898年的"法绍达事件"中与英国在苏丹对峙，双方一度濒临战争，最后法国让步撤出，转而巩固西非殖民地，形成"法属西非联邦"（1895年正式成立）。</p>
-<p><strong>分析应用</strong></p>
-<p>理解这一扩张的关键在于识别其驱动机制而非单一动机：经济利益（原料与市场）、军事战略（海外基地与兵源，如后来两次世界大战中的"西非步兵团"）、以及国内政治需求（茹费理需要用殖民成就转移国内对普法战争失败的关注）三者交织。分析历史事件时，应当追问：谁在推动扩张？以何种借口（传教士保护、"文明使命"）？遭遇了哪些抵抗与外交摩擦（如法绍达事件如何暴露英法竞争的边界）？这种多因果、多主体的解读方式，正是评估任何殖民扩张案例——无论是法国、英国还是其他列强——所应遵循的分析框架。</p>
+<p><strong>定义</strong>：法国殖民扩张（此处指第三共和国时期）是指法国在19世纪80至90年代通过军事征服、不平等条约和“保护国”制度，大规模控制印度支那以及北非、西非领土的过程。由此，法国建立起仅次于英国的世界第二大殖民帝国。其基础在此前已经奠定：1830年起入侵阿尔及利亚，19世纪60年代控制交趾支那。</p>
+<p>主要动因可归为四类：</p>
+<li><strong>经济</strong>：寻找市场、原料和投资场所。</li>
+<li><strong>战略</strong>：获取海军基地与航线据点。</li>
+<li><strong>政治</strong>：在1870至1871年普法战争失败后重振国家威望。</li>
+<li><strong>意识形态</strong>：宣扬所谓“文明使命”，以种族与文化优越论为征服辩护。</li>
+<p><strong>解题示例</strong></p>
+<p><em>问题</em>：分析法国1881年将突尼斯变为保护国的过程。</p>
+<p><em>方法</em>：依次辨认“背景、导火索、手段、统治形式”。</p>
+<li><strong>背景</strong>：突尼斯毗邻法属阿尔及利亚，意大利也对它抱有野心；1878年柏林会议期间，英、德已暗示默许法国行动。</li>
+<li><strong>导火索</strong>：法国以边境部落越境袭扰为由出兵。</li>
+<li><strong>手段</strong>：军队进逼首都，迫使统治者签订《巴尔杜条约》。</li>
+<li><strong>统治形式</strong>：保护国。原有君主名义上保留，外交、军事等实权由法国掌握。</li>
+<p><em>结论</em>：这一行动是战略竞争、外交默许与军事胁迫共同作用的结果，单用“经济利益”无法充分解释。</p>
+<p><strong>解题应用</strong></p>
+<p><em>练习</em>：1885年，总理茹费理已因越北战事受挫而下台，他在议会为扩张辩护，强调工业需要出口市场、舰队需要补给港、“优等种族”对“劣等种族”负有责任。请指出这些论点分别属于哪类动因，并评价这份史料的价值与局限。</p>
+<p><em>解答思路</em>：</p>
+<li><strong>归类</strong>：三个论点依次对应经济、战略和意识形态动因。“法国不能沦为二流国家”一类的主张则属于政治动因。</li>
+<li><strong>价值</strong>：它直接呈现了扩张支持者公开使用的理由。</li>
+<li><strong>局限</strong>：这是政治辩护，不能证明殖民地实际带来了预期收益，也不代表全体法国人（克列孟梭等人就强烈反对），更没有反映被殖民者的声音。</li>
+<li><strong>补充证据</strong>：可查阅贸易与财政数据、议会反对意见，以及越南勤王运动、西非萨摩里·杜尔抵抗斗争的相关材料。</li>
+<p><strong>迁移思考</strong>：1884至1885年的中法战争之后，清政府承认了法国与越南订立的条约；1887年法属印度支那联邦成立，1893年老挝并入其势力范围。1895年法属西非组成联邦。1898年，法军与英军在苏丹的法绍达对峙，最终法国退让。请用上述四类动因解释：法国为何向尼罗河推进，又为何选择让步？提示：分析时应区分“扩张的目标”与“实力和外交环境的限制”。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch08 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1845-1945) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -6,11 +6,15 @@
 <title>France Indochina Defeat | 200Years 7Powers Ch16</title>
 <script>
 MathJax = {
-  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +32,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{padding:40px 24px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,14 +45,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="france-indochina-defeat">France Indochina Defeat</h2>
-<p><strong>定义</strong></p>
-<p>"法国在印度支那的失败"指1946年至1954年间法国为重新确立对越南、老挝、柬埔寨的殖民统治而进行的战争,最终以1954年5月奠边府战役的惨败和《日内瓦协议》签署下的撤军而告终。这场战争的直接背景是[[france_liberation_1945]]——1945年法国从纳粹占领下解放后,戴高乐临时政府急于恢复"法兰西帝国"的国际地位,以证明战后法国仍是一等强国。然而,胡志明领导的越盟已在1945年9月宣布越南独立,法国的复辟企图从一开始就与当地民族主义力量正面冲突。这是二战后"民族解放运动"与"殖民宗主国复辟"两股历史潮流碰撞的典型案例,同类冲突也发生在同一时期的阿尔及利亚、印尼等地。</p>
-<p><strong>具体案例分析</strong></p>
-<p>战争初期,法国凭借装备优势占据军事主动,但越盟军队在武元甲将军指挥下采取持久游击战策略,逐步消耗法军资源。到1954年,法国已在印度支那投入超过40万兵力,战争开支占其国防预算的相当比例,而美国也已承担了法国战费的约70%(通过对法援助)。1954年3月至5月,法军在奠边府山谷构筑要塞,企图诱使越盟主力决战,却低估了越盟通过人力和自行车运输将重炮拆解运上周边高地的能力。经过56天围困,法军1万余名守军于5月7日投降,法方伤亡及被俘人数超过1.6万人。这场失败直接导致法国国内政局动摇,新任总理孟戴斯-弗朗斯上台后迅速推动谈判。</p>
-<p><strong>问题解决应用</strong></p>
-<p>奠边府战役的教训成为理解冷战时期"去殖民化战争"的关键分析框架:一个拥有正规军事优势的宗主国,为何会在自己选择的战场上输给装备和资源都处于劣势的民族武装?答案在于战争性质的错位——法国将其视为一场可以通过常规军事胜利结束的战争,而越盟将其视为关乎民族存亡的持久政治动员。1954年7月《日内瓦协议》以北纬17度线将越南暂时分割为南北两部分,原定1956年举行的全国统一选举因南越吴庭艳政权(在美国支持下)拒绝执行而未能实现,这一未解决的分裂状态为此后美国介入越南、爆发更大规模的越南战争埋下了直接伏笔。分析这一段历史时,应区分"战术层面的军事失败"与"战略层面的政治合法性缺失"——法国的失败正是后者压倒前者的典型证明。</p>
+<h3 id="定义">定义</h3>
+<p><strong>法国在印度支那的失败</strong>，指法国在1946—1954年的第一次印度支那战争中，未能以武力保住殖民统治，最终在奠边府战役中惨败，并依据1954年《日内瓦协议》撤出。对手是胡志明领导的越南独立同盟（越盟），军事指挥为武元甲。</p>
+<p>理解这一失败，可从四个相互作用的因素入手：</p>
+<li><strong>战争性质</strong>：越盟依靠农村根据地打游击战，法军能占城市和交通线，却难以控制乡村。</li>
+<li><strong>外部支援</strong>：1949年中华人民共和国成立后，越盟获得中国的武器与训练；美国则为法国承担了大量军费。</li>
+<li><strong>国内政治</strong>：战事久拖不决、政府更迭频繁，法国公众日益厌战。</li>
+<li><strong>决定性战役</strong>：军事挫败直接改变了谈判桌上的力量对比。</li>
+<h3 id="例题-奠边府为何失守">例题：奠边府为何失守？</h3>
+<p><strong>问题</strong>：法军装备占优，为何在奠边府战败？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>法军意图</strong>：1953年11月空降占领这一偏远谷地，企图切断越盟通往老挝的通道，并诱其主力决战。</li>
+<li><strong>关键假设</strong>：法军认为对方无法把重炮运上周围山地，己方可靠空运维持补给。</li>
+<li><strong>假设破产</strong>：越盟动员大量民工运送物资，将火炮拆解后拖上山，隐蔽布置。</li>
+<li><strong>后果</strong>：1954年3月总攻开始，机场很快瘫痪，补给只能靠空投；5月7日守军失败。</li>
+<p><strong>结论</strong>：败因不只是兵力或装备，更在于法军的战略建立在错误的后勤假设之上。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>题目</strong>：有人说“法国撤出印度支那，完全是因为输掉了奠边府战役”。请评价这一观点。</p>
+<p><strong>解题框架</strong>：</p>
+<li><strong>区分直接原因与长期原因</strong>：奠边府是直接导火索；游击战消耗、外援变化和国内厌战是长期原因。</li>
+<li><strong>做反事实检验</strong>：假如法军守住奠边府，越盟的乡村根基和法国的厌战情绪是否会消失？大概率不会。</li>
+<li><strong>核对时间顺序</strong>：日内瓦会议讨论印度支那问题始于5月8日，即守军失败次日；会议本身早在战役结束前已经商定，说明各方此前已在寻求政治解决。</li>
+<li><strong>写出论点</strong>：“奠边府决定了法国退出的时机和条件，但并非唯一原因。”</li>
+<p><strong>延伸思考</strong>：《日内瓦协议》以北纬17度线为临时军事分界线，并规定1956年举行全国选举。选举最终未举行。请运用“军事结果与政治安排”的关系，分析这为何为后来的越南战争埋下伏笔。</p>
   </main>
-  <footer class="spl-credit"><span class="spl-credit__meta">200Years 7Powers Ch16 (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

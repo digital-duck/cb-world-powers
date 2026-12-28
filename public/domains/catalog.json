@@ -1149,6 +1149,42 @@
         "file": "output/college.zh/sonnet/html/book_science_cross_cutting_synthesis_1845_1945_zh.html",
         "model": "sonnet",
         "language": "zh"
+      },
+      {
+        "target": "uk_wwii_resistance",
+        "file": "output/college.en/sonnet/html/book_uk_wwii_resistance.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "france_defeat_and_occupation",
+        "file": "output/college.en/sonnet/html/book_france_defeat_and_occupation.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "china_japanese_invasion",
+        "file": "output/college.en/sonnet/html/book_china_japanese_invasion.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "uk_wwii_resistance",
+        "file": "output/college.zh/sonnet/html/book_uk_wwii_resistance_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "france_defeat_and_occupation",
+        "file": "output/college.zh/sonnet/html/book_france_defeat_and_occupation_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "china_japanese_invasion",
+        "file": "output/college.zh/sonnet/html/book_china_japanese_invasion_zh.html",
+        "model": "sonnet",
+        "language": "zh"
       }
     ],
     "generated_concepts": [
@@ -1209,9 +1245,51 @@
         "language": "en"
       },
       {
-        "name": "appeasement_isolationism_cost",
-        "label": "Appeasement Isolationism Cost",
+        "name": "appeasement_isolationism_cost_zh",
+        "label": "Appeasement Isolationism Cost Zh",
         "file": "output/college.zh/sonnet/html/concept_appeasement_isolationism_cost_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "china_civil_war_interrupted",
+        "label": "China Civil War Interrupted",
+        "file": "output/college.en/sonnet/html/concept_china_civil_war_interrupted.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "china_civil_war_interrupted_zh",
+        "label": "China Civil War Interrupted Zh",
+        "file": "output/college.zh/sonnet/html/concept_china_civil_war_interrupted_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "china_japanese_invasion",
+        "label": "China Japanese Invasion",
+        "file": "output/college.en/sonnet/html/concept_china_japanese_invasion.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "china_japanese_invasion_zh",
+        "label": "China Japanese Invasion Zh",
+        "file": "output/college.zh/sonnet/html/concept_china_japanese_invasion_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "china_nationalist_unification",
+        "label": "China Nationalist Unification",
+        "file": "output/college.en/sonnet/html/concept_china_nationalist_unification.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "china_nationalist_unification_zh",
+        "label": "China Nationalist Unification Zh",
+        "file": "output/college.zh/sonnet/html/concept_china_nationalist_unification_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -1272,9 +1350,23 @@
         "language": "en"
       },
       {
-        "name": "china_qing_collapse",
-        "label": "China Qing Collapse",
+        "name": "china_qing_collapse_zh",
+        "label": "China Qing Collapse Zh",
         "file": "output/college.zh/sonnet/html/concept_china_qing_collapse_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "china_warlord_fragmentation",
+        "label": "China Warlord Fragmentation",
+        "file": "output/college.en/sonnet/html/concept_china_warlord_fragmentation.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "china_warlord_fragmentation_zh",
+        "label": "China Warlord Fragmentation Zh",
+        "file": "output/college.zh/sonnet/html/concept_china_warlord_fragmentation_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -1335,8 +1427,8 @@
         "language": "en"
       },
       {
-        "name": "colonial_order_and_its_costs",
-        "label": "Colonial Order And Its Costs",
+        "name": "colonial_order_and_its_costs_zh",
+        "label": "Colonial Order And Its Costs Zh",
         "file": "output/college.zh/sonnet/html/concept_colonial_order_and_its_costs_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1398,8 +1490,8 @@
         "language": "en"
       },
       {
-        "name": "economic_instability_extremism",
-        "label": "Economic Instability Extremism",
+        "name": "economic_instability_extremism_zh",
+        "label": "Economic Instability Extremism Zh",
         "file": "output/college.zh/sonnet/html/concept_economic_instability_extremism_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1461,9 +1553,51 @@
         "language": "en"
       },
       {
-        "name": "france_colonial_expansion",
-        "label": "France Colonial Expansion",
+        "name": "france_colonial_expansion_zh",
+        "label": "France Colonial Expansion Zh",
         "file": "output/college.zh/sonnet/html/concept_france_colonial_expansion_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "france_defeat_and_occupation",
+        "label": "France Defeat And Occupation",
+        "file": "output/college.en/sonnet/html/concept_france_defeat_and_occupation.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "france_defeat_and_occupation_zh",
+        "label": "France Defeat And Occupation Zh",
+        "file": "output/college.zh/sonnet/html/concept_france_defeat_and_occupation_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "france_interwar_fragility",
+        "label": "France Interwar Fragility",
+        "file": "output/college.en/sonnet/html/concept_france_interwar_fragility.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "france_interwar_fragility_zh",
+        "label": "France Interwar Fragility Zh",
+        "file": "output/college.zh/sonnet/html/concept_france_interwar_fragility_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "france_revanchism",
+        "label": "France Revanchism",
+        "file": "output/college.en/sonnet/html/concept_france_revanchism.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "france_revanchism_zh",
+        "label": "France Revanchism Zh",
+        "file": "output/college.zh/sonnet/html/concept_france_revanchism_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -1524,9 +1658,23 @@
         "language": "en"
       },
       {
-        "name": "france_second_empire_ambition",
-        "label": "France Second Empire Ambition",
+        "name": "france_second_empire_ambition_zh",
+        "label": "France Second Empire Ambition Zh",
         "file": "output/college.zh/sonnet/html/concept_france_second_empire_ambition_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "france_wwi_devastation",
+        "label": "France Wwi Devastation",
+        "file": "output/college.en/sonnet/html/concept_france_wwi_devastation.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "france_wwi_devastation_zh",
+        "label": "France Wwi Devastation Zh",
+        "file": "output/college.zh/sonnet/html/concept_france_wwi_devastation_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -1587,8 +1735,8 @@
         "language": "en"
       },
       {
-        "name": "german_unification_1871",
-        "label": "German Unification 1871",
+        "name": "german_unification_1871_zh",
+        "label": "German Unification 1871 Zh",
         "file": "output/college.zh/sonnet/html/concept_german_unification_1871_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1650,8 +1798,8 @@
         "language": "en"
       },
       {
-        "name": "germany_nazi_rise",
-        "label": "Germany Nazi Rise",
+        "name": "germany_nazi_rise_zh",
+        "label": "Germany Nazi Rise Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_nazi_rise_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1713,8 +1861,8 @@
         "language": "en"
       },
       {
-        "name": "germany_weimar_instability",
-        "label": "Germany Weimar Instability",
+        "name": "germany_weimar_instability_zh",
+        "label": "Germany Weimar Instability Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_weimar_instability_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1776,8 +1924,8 @@
         "language": "en"
       },
       {
-        "name": "germany_weltpolitik_rivalry",
-        "label": "Germany Weltpolitik Rivalry",
+        "name": "germany_weltpolitik_rivalry_zh",
+        "label": "Germany Weltpolitik Rivalry Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_weltpolitik_rivalry_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1839,8 +1987,8 @@
         "language": "en"
       },
       {
-        "name": "germany_wwi_defeat",
-        "label": "Germany Wwi Defeat",
+        "name": "germany_wwi_defeat_zh",
+        "label": "Germany Wwi Defeat Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_wwi_defeat_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1902,8 +2050,8 @@
         "language": "en"
       },
       {
-        "name": "germany_wwii_defeat",
-        "label": "Germany Wwii Defeat",
+        "name": "germany_wwii_defeat_zh",
+        "label": "Germany Wwii Defeat Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_wwii_defeat_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -1965,8 +2113,8 @@
         "language": "en"
       },
       {
-        "name": "great_power_rivalry",
-        "label": "Great Power Rivalry",
+        "name": "great_power_rivalry_zh",
+        "label": "Great Power Rivalry Zh",
         "file": "output/college.zh/sonnet/html/concept_great_power_rivalry_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2028,8 +2176,8 @@
         "language": "en"
       },
       {
-        "name": "industrial_capacity_and_outcome",
-        "label": "Industrial Capacity And Outcome",
+        "name": "industrial_capacity_and_outcome_zh",
+        "label": "Industrial Capacity And Outcome Zh",
         "file": "output/college.zh/sonnet/html/concept_industrial_capacity_and_outcome_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2091,8 +2239,8 @@
         "language": "en"
       },
       {
-        "name": "japan_china_war",
-        "label": "Japan China War",
+        "name": "japan_china_war_zh",
+        "label": "Japan China War Zh",
         "file": "output/college.zh/sonnet/html/concept_japan_china_war_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2154,8 +2302,8 @@
         "language": "en"
       },
       {
-        "name": "japan_depression_militarism",
-        "label": "Japan Depression Militarism",
+        "name": "japan_depression_militarism_zh",
+        "label": "Japan Depression Militarism Zh",
         "file": "output/college.zh/sonnet/html/concept_japan_depression_militarism_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2217,8 +2365,8 @@
         "language": "en"
       },
       {
-        "name": "japan_imperial_expansion",
-        "label": "Japan Imperial Expansion",
+        "name": "japan_imperial_expansion_zh",
+        "label": "Japan Imperial Expansion Zh",
         "file": "output/college.zh/sonnet/html/concept_japan_imperial_expansion_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2280,8 +2428,8 @@
         "language": "en"
       },
       {
-        "name": "japan_meiji_modernization",
-        "label": "Japan Meiji Modernization",
+        "name": "japan_meiji_modernization_zh",
+        "label": "Japan Meiji Modernization Zh",
         "file": "output/college.zh/sonnet/html/concept_japan_meiji_modernization_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2343,8 +2491,8 @@
         "language": "en"
       },
       {
-        "name": "japan_pacific_war_defeat",
-        "label": "Japan Pacific War Defeat",
+        "name": "japan_pacific_war_defeat_zh",
+        "label": "Japan Pacific War Defeat Zh",
         "file": "output/college.zh/sonnet/html/concept_japan_pacific_war_defeat_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2406,8 +2554,8 @@
         "language": "en"
       },
       {
-        "name": "japan_prussian_model_emulation",
-        "label": "Japan Prussian Model Emulation",
+        "name": "japan_prussian_model_emulation_zh",
+        "label": "Japan Prussian Model Emulation Zh",
         "file": "output/college.zh/sonnet/html/concept_japan_prussian_model_emulation_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2469,8 +2617,8 @@
         "language": "en"
       },
       {
-        "name": "meiji_restoration",
-        "label": "Meiji Restoration",
+        "name": "meiji_restoration_zh",
+        "label": "Meiji Restoration Zh",
         "file": "output/college.zh/sonnet/html/concept_meiji_restoration_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2532,8 +2680,8 @@
         "language": "en"
       },
       {
-        "name": "qing_dynasty_decline",
-        "label": "Qing Dynasty Decline",
+        "name": "qing_dynasty_decline_zh",
+        "label": "Qing Dynasty Decline Zh",
         "file": "output/college.zh/sonnet/html/concept_qing_dynasty_decline_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2595,8 +2743,8 @@
         "language": "en"
       },
       {
-        "name": "revisionist_powers_pattern",
-        "label": "Revisionist Powers Pattern",
+        "name": "revisionist_powers_pattern_zh",
+        "label": "Revisionist Powers Pattern Zh",
         "file": "output/college.zh/sonnet/html/concept_revisionist_powers_pattern_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2658,8 +2806,8 @@
         "language": "en"
       },
       {
-        "name": "russia_1905_crisis",
-        "label": "Russia 1905 Crisis",
+        "name": "russia_1905_crisis_zh",
+        "label": "Russia 1905 Crisis Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_1905_crisis_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2721,8 +2869,8 @@
         "language": "en"
       },
       {
-        "name": "russia_bolshevik_revolution",
-        "label": "Russia Bolshevik Revolution",
+        "name": "russia_bolshevik_revolution_zh",
+        "label": "Russia Bolshevik Revolution Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_bolshevik_revolution_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2784,8 +2932,8 @@
         "language": "en"
       },
       {
-        "name": "russia_reform_and_reaction",
-        "label": "Russia Reform And Reaction",
+        "name": "russia_reform_and_reaction_zh",
+        "label": "Russia Reform And Reaction Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_reform_and_reaction_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2847,8 +2995,8 @@
         "language": "en"
       },
       {
-        "name": "russia_stalinist_terror",
-        "label": "Russia Stalinist Terror",
+        "name": "russia_stalinist_terror_zh",
+        "label": "Russia Stalinist Terror Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_stalinist_terror_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2910,8 +3058,8 @@
         "language": "en"
       },
       {
-        "name": "russia_wwi_collapse",
-        "label": "Russia Wwi Collapse",
+        "name": "russia_wwi_collapse_zh",
+        "label": "Russia Wwi Collapse Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_wwi_collapse_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -2973,8 +3121,8 @@
         "language": "en"
       },
       {
-        "name": "russia_wwii_victory",
-        "label": "Russia Wwii Victory",
+        "name": "russia_wwii_victory_zh",
+        "label": "Russia Wwii Victory Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_wwii_victory_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3036,8 +3184,8 @@
         "language": "en"
       },
       {
-        "name": "russian_autocracy",
-        "label": "Russian Autocracy",
+        "name": "russian_autocracy_zh",
+        "label": "Russian Autocracy Zh",
         "file": "output/college.zh/sonnet/html/concept_russian_autocracy_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3050,8 +3198,8 @@
         "language": "en"
       },
       {
-        "name": "science_atomic_bomb_1945",
-        "label": "Science Atomic Bomb 1945",
+        "name": "science_atomic_bomb_1945_zh",
+        "label": "Science Atomic Bomb 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_science_atomic_bomb_1945_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3064,8 +3212,8 @@
         "language": "en"
       },
       {
-        "name": "science_cross_cutting_synthesis_1845_1945",
-        "label": "Science Cross Cutting Synthesis 1845 1945",
+        "name": "science_cross_cutting_synthesis_1845_1945_zh",
+        "label": "Science Cross Cutting Synthesis 1845 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_science_cross_cutting_synthesis_1845_1945_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3078,8 +3226,8 @@
         "language": "en"
       },
       {
-        "name": "science_darwinism_and_germ_theory",
-        "label": "Science Darwinism And Germ Theory",
+        "name": "science_darwinism_and_germ_theory_zh",
+        "label": "Science Darwinism And Germ Theory Zh",
         "file": "output/college.zh/sonnet/html/concept_science_darwinism_and_germ_theory_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3092,8 +3240,8 @@
         "language": "en"
       },
       {
-        "name": "science_electrification_and_chemistry",
-        "label": "Science Electrification And Chemistry",
+        "name": "science_electrification_and_chemistry_zh",
+        "label": "Science Electrification And Chemistry Zh",
         "file": "output/college.zh/sonnet/html/concept_science_electrification_and_chemistry_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3106,8 +3254,8 @@
         "language": "en"
       },
       {
-        "name": "science_electrification_shifts_power",
-        "label": "Science Electrification Shifts Power",
+        "name": "science_electrification_shifts_power_zh",
+        "label": "Science Electrification Shifts Power Zh",
         "file": "output/college.zh/sonnet/html/concept_science_electrification_shifts_power_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3120,8 +3268,8 @@
         "language": "en"
       },
       {
-        "name": "science_faraday_darwin_era",
-        "label": "Science Faraday Darwin Era",
+        "name": "science_faraday_darwin_era_zh",
+        "label": "Science Faraday Darwin Era Zh",
         "file": "output/college.zh/sonnet/html/concept_science_faraday_darwin_era_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3134,8 +3282,8 @@
         "language": "en"
       },
       {
-        "name": "science_haber_bosch_and_aviation",
-        "label": "Science Haber Bosch And Aviation",
+        "name": "science_haber_bosch_and_aviation_zh",
+        "label": "Science Haber Bosch And Aviation Zh",
         "file": "output/college.zh/sonnet/html/concept_science_haber_bosch_and_aviation_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3148,8 +3296,8 @@
         "language": "en"
       },
       {
-        "name": "science_haber_bosch_and_wwi_length",
-        "label": "Science Haber Bosch And Wwi Length",
+        "name": "science_haber_bosch_and_wwi_length_zh",
+        "label": "Science Haber Bosch And Wwi Length Zh",
         "file": "output/college.zh/sonnet/html/concept_science_haber_bosch_and_wwi_length_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3162,8 +3310,8 @@
         "language": "en"
       },
       {
-        "name": "science_nuclear_ends_pacific_war",
-        "label": "Science Nuclear Ends Pacific War",
+        "name": "science_nuclear_ends_pacific_war_zh",
+        "label": "Science Nuclear Ends Pacific War Zh",
         "file": "output/college.zh/sonnet/html/concept_science_nuclear_ends_pacific_war_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3176,8 +3324,8 @@
         "language": "en"
       },
       {
-        "name": "science_penicillin_and_nuclear_fission",
-        "label": "Science Penicillin And Nuclear Fission",
+        "name": "science_penicillin_and_nuclear_fission_zh",
+        "label": "Science Penicillin And Nuclear Fission Zh",
         "file": "output/college.zh/sonnet/html/concept_science_penicillin_and_nuclear_fission_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3190,8 +3338,8 @@
         "language": "en"
       },
       {
-        "name": "science_radioactivity_and_quantum",
-        "label": "Science Radioactivity And Quantum",
+        "name": "science_radioactivity_and_quantum_zh",
+        "label": "Science Radioactivity And Quantum Zh",
         "file": "output/college.zh/sonnet/html/concept_science_radioactivity_and_quantum_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3253,8 +3401,8 @@
         "language": "en"
       },
       {
-        "name": "uk_entente_and_wwi",
-        "label": "Uk Entente And Wwi",
+        "name": "uk_entente_and_wwi_zh",
+        "label": "Uk Entente And Wwi Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_entente_and_wwi_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3316,8 +3464,8 @@
         "language": "en"
       },
       {
-        "name": "uk_interwar_strain",
-        "label": "Uk Interwar Strain",
+        "name": "uk_interwar_strain_zh",
+        "label": "Uk Interwar Strain Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_interwar_strain_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3379,8 +3527,8 @@
         "language": "en"
       },
       {
-        "name": "uk_pax_britannica",
-        "label": "Uk Pax Britannica",
+        "name": "uk_pax_britannica_zh",
+        "label": "Uk Pax Britannica Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_pax_britannica_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3442,8 +3590,8 @@
         "language": "en"
       },
       {
-        "name": "uk_scramble_for_africa",
-        "label": "Uk Scramble For Africa",
+        "name": "uk_scramble_for_africa_zh",
+        "label": "Uk Scramble For Africa Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_scramble_for_africa_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3505,9 +3653,23 @@
         "language": "en"
       },
       {
-        "name": "uk_suez_and_raj",
-        "label": "Uk Suez And Raj",
+        "name": "uk_suez_and_raj_zh",
+        "label": "Uk Suez And Raj Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_suez_and_raj_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "uk_wwii_resistance",
+        "label": "Uk Wwii Resistance",
+        "file": "output/college.en/sonnet/html/concept_uk_wwii_resistance.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "uk_wwii_resistance_zh",
+        "label": "Uk Wwii Resistance Zh",
+        "file": "output/college.zh/sonnet/html/concept_uk_wwii_resistance_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -3568,8 +3730,8 @@
         "language": "en"
       },
       {
-        "name": "us_arsenal_of_democracy",
-        "label": "Us Arsenal Of Democracy",
+        "name": "us_arsenal_of_democracy_zh",
+        "label": "Us Arsenal Of Democracy Zh",
         "file": "output/college.zh/sonnet/html/concept_us_arsenal_of_democracy_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3631,8 +3793,8 @@
         "language": "en"
       },
       {
-        "name": "us_gilded_age",
-        "label": "Us Gilded Age",
+        "name": "us_gilded_age_zh",
+        "label": "Us Gilded Age Zh",
         "file": "output/college.zh/sonnet/html/concept_us_gilded_age_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3694,8 +3856,8 @@
         "language": "en"
       },
       {
-        "name": "us_great_depression",
-        "label": "Us Great Depression",
+        "name": "us_great_depression_zh",
+        "label": "Us Great Depression Zh",
         "file": "output/college.zh/sonnet/html/concept_us_great_depression_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3757,8 +3919,8 @@
         "language": "en"
       },
       {
-        "name": "us_industrial_rise",
-        "label": "Us Industrial Rise",
+        "name": "us_industrial_rise_zh",
+        "label": "Us Industrial Rise Zh",
         "file": "output/college.zh/sonnet/html/concept_us_industrial_rise_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3820,8 +3982,8 @@
         "language": "en"
       },
       {
-        "name": "us_overseas_imperialism",
-        "label": "Us Overseas Imperialism",
+        "name": "us_overseas_imperialism_zh",
+        "label": "Us Overseas Imperialism Zh",
         "file": "output/college.zh/sonnet/html/concept_us_overseas_imperialism_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3883,8 +4045,8 @@
         "language": "en"
       },
       {
-        "name": "us_wwi_and_isolationism",
-        "label": "Us Wwi And Isolationism",
+        "name": "us_wwi_and_isolationism_zh",
+        "label": "Us Wwi And Isolationism Zh",
         "file": "output/college.zh/sonnet/html/concept_us_wwi_and_isolationism_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -3946,8 +4108,8 @@
         "language": "en"
       },
       {
-        "name": "vigilance_pattern_synthesis",
-        "label": "Vigilance Pattern Synthesis",
+        "name": "vigilance_pattern_synthesis_zh",
+        "label": "Vigilance Pattern Synthesis Zh",
         "file": "output/college.zh/sonnet/html/concept_vigilance_pattern_synthesis_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4231,6 +4393,66 @@
         "file": "output/college.zh/sonnet/html/book_science_cross_cutting_synthesis_1945_2025_zh.html",
         "model": "sonnet",
         "language": "zh"
+      },
+      {
+        "target": "france_recent_instability",
+        "file": "output/college.en/sonnet/html/book_france_recent_instability.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "germany_zeitenwende_2022",
+        "file": "output/college.en/sonnet/html/book_germany_zeitenwende_2022.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "russia_ukraine_war_2022",
+        "file": "output/college.en/sonnet/html/book_russia_ukraine_war_2022.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "japan_abe_era",
+        "file": "output/college.en/sonnet/html/book_japan_abe_era.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "china_hongkong_and_covid",
+        "file": "output/college.en/sonnet/html/book_china_hongkong_and_covid.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "target": "france_recent_instability",
+        "file": "output/college.zh/sonnet/html/book_france_recent_instability_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "germany_zeitenwende_2022",
+        "file": "output/college.zh/sonnet/html/book_germany_zeitenwende_2022_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "russia_ukraine_war_2022",
+        "file": "output/college.zh/sonnet/html/book_russia_ukraine_war_2022_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "japan_abe_era",
+        "file": "output/college.zh/sonnet/html/book_japan_abe_era_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "china_hongkong_and_covid",
+        "file": "output/college.zh/sonnet/html/book_china_hongkong_and_covid_zh.html",
+        "model": "sonnet",
+        "language": "zh"
       }
     ],
     "generated_concepts": [
@@ -4263,8 +4485,8 @@
         "language": "en"
       },
       {
-        "name": "authoritarian_consolidation_pattern",
-        "label": "Authoritarian Consolidation Pattern",
+        "name": "authoritarian_consolidation_pattern_zh",
+        "label": "Authoritarian Consolidation Pattern Zh",
         "file": "output/college.zh/sonnet/html/concept_authoritarian_consolidation_pattern_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4298,8 +4520,8 @@
         "language": "en"
       },
       {
-        "name": "china_civil_war_resumption_1945",
-        "label": "China Civil War Resumption 1945",
+        "name": "china_civil_war_resumption_1945_zh",
+        "label": "China Civil War Resumption 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_china_civil_war_resumption_1945_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4333,9 +4555,23 @@
         "language": "en"
       },
       {
-        "name": "china_communist_consolidation",
-        "label": "China Communist Consolidation",
+        "name": "china_communist_consolidation_zh",
+        "label": "China Communist Consolidation Zh",
         "file": "output/college.zh/sonnet/html/concept_china_communist_consolidation_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "china_hongkong_and_covid",
+        "label": "China Hongkong And Covid",
+        "file": "output/college.en/sonnet/html/concept_china_hongkong_and_covid.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "china_hongkong_and_covid_zh",
+        "label": "China Hongkong And Covid Zh",
+        "file": "output/college.zh/sonnet/html/concept_china_hongkong_and_covid_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -4368,8 +4604,8 @@
         "language": "en"
       },
       {
-        "name": "china_maoist_upheaval",
-        "label": "China Maoist Upheaval",
+        "name": "china_maoist_upheaval_zh",
+        "label": "China Maoist Upheaval Zh",
         "file": "output/college.zh/sonnet/html/concept_china_maoist_upheaval_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4403,8 +4639,8 @@
         "language": "en"
       },
       {
-        "name": "china_reform_and_opening",
-        "label": "China Reform And Opening",
+        "name": "china_reform_and_opening_zh",
+        "label": "China Reform And Opening Zh",
         "file": "output/college.zh/sonnet/html/concept_china_reform_and_opening_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4438,8 +4674,8 @@
         "language": "en"
       },
       {
-        "name": "china_rise_as_power",
-        "label": "China Rise As Power",
+        "name": "china_rise_as_power_zh",
+        "label": "China Rise As Power Zh",
         "file": "output/college.zh/sonnet/html/concept_china_rise_as_power_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4501,13 +4737,6 @@
         "language": "en"
       },
       {
-        "name": "cold_war_bipolar_order",
-        "label": "Cold War Bipolar Order",
-        "file": "output/college.zh/sonnet/html/concept_cold_war_bipolar_order_zh.html",
-        "model": "sonnet",
-        "language": "zh"
-      },
-      {
         "name": "cold_war_bipolar_order_pattern",
         "label": "Cold War Bipolar Order Pattern",
         "file": "output/college.en/gemma4/html/concept_cold_war_bipolar_order_pattern.html",
@@ -4564,9 +4793,16 @@
         "language": "en"
       },
       {
-        "name": "cold_war_bipolar_order_pattern",
-        "label": "Cold War Bipolar Order Pattern",
+        "name": "cold_war_bipolar_order_pattern_zh",
+        "label": "Cold War Bipolar Order Pattern Zh",
         "file": "output/college.zh/sonnet/html/concept_cold_war_bipolar_order_pattern_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "cold_war_bipolar_order_zh",
+        "label": "Cold War Bipolar Order Zh",
+        "file": "output/college.zh/sonnet/html/concept_cold_war_bipolar_order_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -4606,8 +4842,8 @@
         "language": "en"
       },
       {
-        "name": "decolonization_wave_pattern",
-        "label": "Decolonization Wave Pattern",
+        "name": "decolonization_wave_pattern_zh",
+        "label": "Decolonization Wave Pattern Zh",
         "file": "output/college.zh/sonnet/html/concept_decolonization_wave_pattern_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4641,8 +4877,8 @@
         "language": "en"
       },
       {
-        "name": "economic_integration_pattern",
-        "label": "Economic Integration Pattern",
+        "name": "economic_integration_pattern_zh",
+        "label": "Economic Integration Pattern Zh",
         "file": "output/college.zh/sonnet/html/concept_economic_integration_pattern_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4683,8 +4919,8 @@
         "language": "en"
       },
       {
-        "name": "france_algerian_war",
-        "label": "France Algerian War",
+        "name": "france_algerian_war_zh",
+        "label": "France Algerian War Zh",
         "file": "output/college.zh/sonnet/html/concept_france_algerian_war_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4718,8 +4954,8 @@
         "language": "en"
       },
       {
-        "name": "france_fifth_republic_eu_integration",
-        "label": "France Fifth Republic Eu Integration",
+        "name": "france_fifth_republic_eu_integration_zh",
+        "label": "France Fifth Republic Eu Integration Zh",
         "file": "output/college.zh/sonnet/html/concept_france_fifth_republic_eu_integration_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4760,8 +4996,8 @@
         "language": "en"
       },
       {
-        "name": "france_indochina_defeat",
-        "label": "France Indochina Defeat",
+        "name": "france_indochina_defeat_zh",
+        "label": "France Indochina Defeat Zh",
         "file": "output/college.zh/sonnet/html/concept_france_indochina_defeat_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -4802,9 +5038,37 @@
         "language": "en"
       },
       {
-        "name": "france_liberation_1945",
-        "label": "France Liberation 1945",
+        "name": "france_liberation_1945_zh",
+        "label": "France Liberation 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_france_liberation_1945_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "france_may68_social_change",
+        "label": "France May68 Social Change",
+        "file": "output/college.en/sonnet/html/concept_france_may68_social_change.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "france_may68_social_change_zh",
+        "label": "France May68 Social Change Zh",
+        "file": "output/college.zh/sonnet/html/concept_france_may68_social_change_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "france_recent_instability",
+        "label": "France Recent Instability",
+        "file": "output/college.en/sonnet/html/concept_france_recent_instability.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "france_recent_instability_zh",
+        "label": "France Recent Instability Zh",
+        "file": "output/college.zh/sonnet/html/concept_france_recent_instability_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -4837,9 +5101,23 @@
         "language": "en"
       },
       {
-        "name": "germany_division_and_wall",
-        "label": "Germany Division And Wall",
+        "name": "germany_division_and_wall_zh",
+        "label": "Germany Division And Wall Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_division_and_wall_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "germany_merkel_era",
+        "label": "Germany Merkel Era",
+        "file": "output/college.en/sonnet/html/concept_germany_merkel_era.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "germany_merkel_era_zh",
+        "label": "Germany Merkel Era Zh",
+        "file": "output/college.zh/sonnet/html/concept_germany_merkel_era_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -4872,9 +5150,23 @@
         "language": "en"
       },
       {
-        "name": "germany_occupation_1945",
-        "label": "Germany Occupation 1945",
+        "name": "germany_occupation_1945_zh",
+        "label": "Germany Occupation 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_occupation_1945_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "germany_reunification_1990",
+        "label": "Germany Reunification 1990",
+        "file": "output/college.en/sonnet/html/concept_germany_reunification_1990.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "germany_reunification_1990_zh",
+        "label": "Germany Reunification 1990 Zh",
+        "file": "output/college.zh/sonnet/html/concept_germany_reunification_1990_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -4907,9 +5199,23 @@
         "language": "en"
       },
       {
-        "name": "germany_wirtschaftswunder",
-        "label": "Germany Wirtschaftswunder",
+        "name": "germany_wirtschaftswunder_zh",
+        "label": "Germany Wirtschaftswunder Zh",
         "file": "output/college.zh/sonnet/html/concept_germany_wirtschaftswunder_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "germany_zeitenwende_2022",
+        "label": "Germany Zeitenwende 2022",
+        "file": "output/college.en/sonnet/html/concept_germany_zeitenwende_2022.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "germany_zeitenwende_2022_zh",
+        "label": "Germany Zeitenwende 2022 Zh",
+        "file": "output/college.zh/sonnet/html/concept_germany_zeitenwende_2022_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -4942,9 +5248,93 @@
         "language": "en"
       },
       {
-        "name": "globalization_backlash_pattern",
-        "label": "Globalization Backlash Pattern",
+        "name": "globalization_backlash_pattern_zh",
+        "label": "Globalization Backlash Pattern Zh",
         "file": "output/college.zh/sonnet/html/concept_globalization_backlash_pattern_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "japan_abe_era",
+        "label": "Japan Abe Era",
+        "file": "output/college.en/sonnet/html/concept_japan_abe_era.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "japan_abe_era_zh",
+        "label": "Japan Abe Era Zh",
+        "file": "output/college.zh/sonnet/html/concept_japan_abe_era_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "japan_bubble_and_lost_decade",
+        "label": "Japan Bubble And Lost Decade",
+        "file": "output/college.en/sonnet/html/concept_japan_bubble_and_lost_decade.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "japan_bubble_and_lost_decade_zh",
+        "label": "Japan Bubble And Lost Decade Zh",
+        "file": "output/college.zh/sonnet/html/concept_japan_bubble_and_lost_decade_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "japan_disasters_and_resilience",
+        "label": "Japan Disasters And Resilience",
+        "file": "output/college.en/sonnet/html/concept_japan_disasters_and_resilience.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "japan_disasters_and_resilience_zh",
+        "label": "Japan Disasters And Resilience Zh",
+        "file": "output/college.zh/sonnet/html/concept_japan_disasters_and_resilience_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "japan_economic_miracle",
+        "label": "Japan Economic Miracle",
+        "file": "output/college.en/sonnet/html/concept_japan_economic_miracle.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "japan_economic_miracle_zh",
+        "label": "Japan Economic Miracle Zh",
+        "file": "output/college.zh/sonnet/html/concept_japan_economic_miracle_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "japan_occupation_1945",
+        "label": "Japan Occupation 1945",
+        "file": "output/college.en/sonnet/html/concept_japan_occupation_1945.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "japan_occupation_1945_zh",
+        "label": "Japan Occupation 1945 Zh",
+        "file": "output/college.zh/sonnet/html/concept_japan_occupation_1945_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "japan_postwar_constitution_pacifism",
+        "label": "Japan Postwar Constitution Pacifism",
+        "file": "output/college.en/sonnet/html/concept_japan_postwar_constitution_pacifism.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "japan_postwar_constitution_pacifism_zh",
+        "label": "Japan Postwar Constitution Pacifism Zh",
+        "file": "output/college.zh/sonnet/html/concept_japan_postwar_constitution_pacifism_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -5005,8 +5395,8 @@
         "language": "en"
       },
       {
-        "name": "russia_cold_war_buildup",
-        "label": "Russia Cold War Buildup",
+        "name": "russia_cold_war_buildup_zh",
+        "label": "Russia Cold War Buildup Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_cold_war_buildup_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5040,8 +5430,8 @@
         "language": "en"
       },
       {
-        "name": "russia_putin_consolidation",
-        "label": "Russia Putin Consolidation",
+        "name": "russia_putin_consolidation_zh",
+        "label": "Russia Putin Consolidation Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_putin_consolidation_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5075,8 +5465,8 @@
         "language": "en"
       },
       {
-        "name": "russia_soviet_collapse_1991",
-        "label": "Russia Soviet Collapse 1991",
+        "name": "russia_soviet_collapse_1991_zh",
+        "label": "Russia Soviet Collapse 1991 Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_soviet_collapse_1991_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5110,8 +5500,8 @@
         "language": "en"
       },
       {
-        "name": "russia_soviet_interventions",
-        "label": "Russia Soviet Interventions",
+        "name": "russia_soviet_interventions_zh",
+        "label": "Russia Soviet Interventions Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_soviet_interventions_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5173,9 +5563,23 @@
         "language": "en"
       },
       {
-        "name": "russia_soviet_superpower_1945",
-        "label": "Russia Soviet Superpower 1945",
+        "name": "russia_soviet_superpower_1945_zh",
+        "label": "Russia Soviet Superpower 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_russia_soviet_superpower_1945_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "russia_ukraine_war_2022",
+        "label": "Russia Ukraine War 2022",
+        "file": "output/college.en/sonnet/html/concept_russia_ukraine_war_2022.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "russia_ukraine_war_2022_zh",
+        "label": "Russia Ukraine War 2022 Zh",
+        "file": "output/college.zh/sonnet/html/concept_russia_ukraine_war_2022_zh.html",
         "model": "sonnet",
         "language": "zh"
       },
@@ -5187,8 +5591,8 @@
         "language": "en"
       },
       {
-        "name": "science_ai_and_mrna",
-        "label": "Science Ai And Mrna",
+        "name": "science_ai_and_mrna_zh",
+        "label": "Science Ai And Mrna Zh",
         "file": "output/college.zh/sonnet/html/concept_science_ai_and_mrna_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5201,8 +5605,8 @@
         "language": "en"
       },
       {
-        "name": "science_ai_as_new_great_power_axis",
-        "label": "Science Ai As New Great Power Axis",
+        "name": "science_ai_as_new_great_power_axis_zh",
+        "label": "Science Ai As New Great Power Axis Zh",
         "file": "output/college.zh/sonnet/html/concept_science_ai_as_new_great_power_axis_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5215,8 +5619,8 @@
         "language": "en"
       },
       {
-        "name": "science_atomic_age_and_computing_dawn",
-        "label": "Science Atomic Age And Computing Dawn",
+        "name": "science_atomic_age_and_computing_dawn_zh",
+        "label": "Science Atomic Age And Computing Dawn Zh",
         "file": "output/college.zh/sonnet/html/concept_science_atomic_age_and_computing_dawn_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5229,8 +5633,8 @@
         "language": "en"
       },
       {
-        "name": "science_cross_cutting_synthesis_1945_2025",
-        "label": "Science Cross Cutting Synthesis 1945 2025",
+        "name": "science_cross_cutting_synthesis_1945_2025_zh",
+        "label": "Science Cross Cutting Synthesis 1945 2025 Zh",
         "file": "output/college.zh/sonnet/html/concept_science_cross_cutting_synthesis_1945_2025_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5243,8 +5647,8 @@
         "language": "en"
       },
       {
-        "name": "science_dna_and_transistor",
-        "label": "Science Dna And Transistor",
+        "name": "science_dna_and_transistor_zh",
+        "label": "Science Dna And Transistor Zh",
         "file": "output/college.zh/sonnet/html/concept_science_dna_and_transistor_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5257,8 +5661,8 @@
         "language": "en"
       },
       {
-        "name": "science_genomics_and_smartphones",
-        "label": "Science Genomics And Smartphones",
+        "name": "science_genomics_and_smartphones_zh",
+        "label": "Science Genomics And Smartphones Zh",
         "file": "output/college.zh/sonnet/html/concept_science_genomics_and_smartphones_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5271,8 +5675,8 @@
         "language": "en"
       },
       {
-        "name": "science_internet_and_globalization_backlash",
-        "label": "Science Internet And Globalization Backlash",
+        "name": "science_internet_and_globalization_backlash_zh",
+        "label": "Science Internet And Globalization Backlash Zh",
         "file": "output/college.zh/sonnet/html/concept_science_internet_and_globalization_backlash_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5285,8 +5689,8 @@
         "language": "en"
       },
       {
-        "name": "science_personal_computer_and_internet",
-        "label": "Science Personal Computer And Internet",
+        "name": "science_personal_computer_and_internet_zh",
+        "label": "Science Personal Computer And Internet Zh",
         "file": "output/college.zh/sonnet/html/concept_science_personal_computer_and_internet_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5299,8 +5703,8 @@
         "language": "en"
       },
       {
-        "name": "science_space_race_and_microprocessor",
-        "label": "Science Space Race And Microprocessor",
+        "name": "science_space_race_and_microprocessor_zh",
+        "label": "Science Space Race And Microprocessor Zh",
         "file": "output/college.zh/sonnet/html/concept_science_space_race_and_microprocessor_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5313,8 +5717,8 @@
         "language": "en"
       },
       {
-        "name": "science_space_race_as_cold_war_proxy",
-        "label": "Science Space Race As Cold War Proxy",
+        "name": "science_space_race_as_cold_war_proxy_zh",
+        "label": "Science Space Race As Cold War Proxy Zh",
         "file": "output/college.zh/sonnet/html/concept_science_space_race_as_cold_war_proxy_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5348,8 +5752,8 @@
         "language": "en"
       },
       {
-        "name": "uk_brexit_realignment",
-        "label": "Uk Brexit Realignment",
+        "name": "uk_brexit_realignment_zh",
+        "label": "Uk Brexit Realignment Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_brexit_realignment_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5390,8 +5794,8 @@
         "language": "en"
       },
       {
-        "name": "uk_decolonization_wave",
-        "label": "Uk Decolonization Wave",
+        "name": "uk_decolonization_wave_zh",
+        "label": "Uk Decolonization Wave Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_decolonization_wave_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5425,8 +5829,8 @@
         "language": "en"
       },
       {
-        "name": "uk_eec_membership",
-        "label": "Uk Eec Membership",
+        "name": "uk_eec_membership_zh",
+        "label": "Uk Eec Membership Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_eec_membership_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5467,8 +5871,8 @@
         "language": "en"
       },
       {
-        "name": "uk_postwar_settlement_1945",
-        "label": "Uk Postwar Settlement 1945",
+        "name": "uk_postwar_settlement_1945_zh",
+        "label": "Uk Postwar Settlement 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_postwar_settlement_1945_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5502,8 +5906,8 @@
         "language": "en"
       },
       {
-        "name": "uk_suez_humiliation",
-        "label": "Uk Suez Humiliation",
+        "name": "uk_suez_humiliation_zh",
+        "label": "Uk Suez Humiliation Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_suez_humiliation_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5537,8 +5941,8 @@
         "language": "en"
       },
       {
-        "name": "uk_thatcher_restructuring",
-        "label": "Uk Thatcher Restructuring",
+        "name": "uk_thatcher_restructuring_zh",
+        "label": "Uk Thatcher Restructuring Zh",
         "file": "output/college.zh/sonnet/html/concept_uk_thatcher_restructuring_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5572,8 +5976,8 @@
         "language": "en"
       },
       {
-        "name": "usa_civil_rights_and_vietnam",
-        "label": "Usa Civil Rights And Vietnam",
+        "name": "usa_civil_rights_and_vietnam_zh",
+        "label": "Usa Civil Rights And Vietnam Zh",
         "file": "output/college.zh/sonnet/html/concept_usa_civil_rights_and_vietnam_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5635,8 +6039,8 @@
         "language": "en"
       },
       {
-        "name": "usa_cold_war_containment",
-        "label": "Usa Cold War Containment",
+        "name": "usa_cold_war_containment_zh",
+        "label": "Usa Cold War Containment Zh",
         "file": "output/college.zh/sonnet/html/concept_usa_cold_war_containment_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5670,8 +6074,8 @@
         "language": "en"
       },
       {
-        "name": "usa_cold_war_endgame",
-        "label": "Usa Cold War Endgame",
+        "name": "usa_cold_war_endgame_zh",
+        "label": "Usa Cold War Endgame Zh",
         "file": "output/college.zh/sonnet/html/concept_usa_cold_war_endgame_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5705,8 +6109,8 @@
         "language": "en"
       },
       {
-        "name": "usa_polarization_era",
-        "label": "Usa Polarization Era",
+        "name": "usa_polarization_era_zh",
+        "label": "Usa Polarization Era Zh",
         "file": "output/college.zh/sonnet/html/concept_usa_polarization_era_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5768,8 +6172,8 @@
         "language": "en"
       },
       {
-        "name": "usa_postwar_superpower_1945",
-        "label": "Usa Postwar Superpower 1945",
+        "name": "usa_postwar_superpower_1945_zh",
+        "label": "Usa Postwar Superpower 1945 Zh",
         "file": "output/college.zh/sonnet/html/concept_usa_postwar_superpower_1945_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5803,8 +6207,8 @@
         "language": "en"
       },
       {
-        "name": "usa_war_on_terror",
-        "label": "Usa War On Terror",
+        "name": "usa_war_on_terror_zh",
+        "label": "Usa War On Terror Zh",
         "file": "output/college.zh/sonnet/html/concept_usa_war_on_terror_zh.html",
         "model": "sonnet",
         "language": "zh"
@@ -5838,8 +6242,8 @@
         "language": "en"
       },
       {
-        "name": "vigilance_2045_synthesis",
-        "label": "Vigilance 2045 Synthesis",
+        "name": "vigilance_2045_synthesis_zh",
+        "label": "Vigilance 2045 Synthesis Zh",
         "file": "output/college.zh/sonnet/html/concept_vigilance_2045_synthesis_zh.html",
         "model": "sonnet",
         "language": "zh"

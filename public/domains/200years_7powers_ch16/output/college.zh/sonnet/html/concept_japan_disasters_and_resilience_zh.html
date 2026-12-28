@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan Disasters And Resilience | 200Years 7Powers Ch16</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{padding:40px 24px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="japan-disasters-and-resilience">Japan Disasters And Resilience</h2>
+<p><strong>日本的灾害与韧性</strong>，指日本社会承受地震、海啸等冲击，并从中恢复、调整制度的能力。分析时要区分三点：致灾因子（自然现象本身）、暴露度（处在危险中的人与资产）、脆弱性（易受损的程度）。灾害的后果由三者共同决定。</p>
+<p>1995年阪神（神户）地震的矩震级约为6.9，遇难约6400人，许多人死于老旧房屋倒塌；政府救援迟缓，大批志愿者填补缺口，推动了1998年《特定非营利活动促进法》出台。2011年东日本大地震的矩震级约为9.0，死亡和失踪约1.8万人，主要死因是溺水。海啸还使福岛第一核电站丧失冷却能力，三座反应堆堆芯熔毁。</p>
+<h3 id="例题-两次地震与海啸有多强">例题：两次地震与海啸有多强？</h3>
+<p>地震波辐射能量 $E$（焦耳）与矩震级 $M_w$ 的经验关系为</p>
+$$\log_{10}E = 1.5M_w + 4.8$$
+<p>两次地震的能量比为</p>
+$$\frac{E_{2011}}{E_{1995}} = 10^{1.5(9.0-6.9)} = 10^{3.15} \approx 1400$$
+<p>震级只差2.1，能量却相差约一千四百倍。</p>
+<p>海啸波长远大于水深 $h$，波速近似为 $c=\sqrt{gh}$。取 $h=4000\ \text{m}$，得 $c\approx198\ \text{m/s}$，约合每小时710公里。到了水深 $100\ \text{m}$ 处，波速降至约 $31\ \text{m/s}$，波长缩短，波高增大。</p>
+<h3 id="问题解决-如何评价应对与能源政策">问题解决：如何评价应对与能源政策？</h3>
+<p><strong>情境</strong>：某沿海城镇距震源130公里，能否只依靠海堤？</p>
+<li><strong>估算时间</strong>：若全程按4000米水深计算，传播约需 $130000/198\approx660$ 秒，即约11分钟。近岸水浅，实际用时更长，但居民仍须立即撤离，不能坐等详细通报。</li>
+<li><strong>检验假设</strong>：福岛第一核电站主要厂区高出海面约10米，海啸高度约14至15米，超过了设计预想。国会事故调查委员会认定这场事故“显然是人祸”。</li>
+<li><strong>组合对策</strong>：海堤应与高地避难、预警、演练和备用电源配合，避免单点失效。</li>
+<li><strong>权衡代价</strong>：事故后核电一度几乎全部停运，化石燃料进口增加，加重了长期经济停滞下的贸易与财政压力。日本2012年设立原子力规制委员会，后来逐步重启核电。评价时须同时比较安全、成本、能源自给与碳排放。</li>
+<p><strong>练习</strong>：若你负责该城镇的有限预算，在加高海堤与修建避难高台之间如何分配？请说明你对暴露度、脆弱性和预警时间所作的假设。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">200 Years of 7 World Powers: World Summary (1945-2045) (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>
